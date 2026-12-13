@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:17:09.694401598Z",
+  "release_date": "2026-12-13T18:17:17.863604367Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -204,6 +204,24 @@
             {
               "SHA": "e49b14b9",
               "Subject": "Add the Elasticsearch/OpenSearch and RabbitMQ DC-DR clients (#276)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/documentdb",
+      "releases": [
+        {
+          "tag": "v0.7.0",
+          "commits": [
+            {
+              "SHA": "7ec1e3c5",
+              "Subject": "Prepare for release v0.7.0 (#58)"
+            },
+            {
+              "SHA": "d4783ac2",
+              "Subject": "Drop RestoreSession watch so KubeStash stays optional (#57)"
             }
           ]
         }

@@ -88,6 +88,15 @@
 
 
 
+## [kubedb/documentdb](https://github.com/kubedb/documentdb)
+
+### [v0.7.0](https://github.com/kubedb/documentdb/releases/tag/v0.7.0)
+
+- [7ec1e3c5](https://github.com/kubedb/documentdb/commit/7ec1e3c5) Prepare for release v0.7.0 (#58)
+- [d4783ac2](https://github.com/kubedb/documentdb/commit/d4783ac2) Drop RestoreSession watch so KubeStash stays optional (#57)
+
+
+
 ## [kubedb/documentdb-coordinator](https://github.com/kubedb/documentdb-coordinator)
 
 ### [v0.6.0](https://github.com/kubedb/documentdb-coordinator/releases/tag/v0.6.0)

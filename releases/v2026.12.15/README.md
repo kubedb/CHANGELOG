@@ -381,6 +381,15 @@
 
 
 
+## [kubedb/redis](https://github.com/kubedb/redis)
+
+### [v0.63.0](https://github.com/kubedb/redis/releases/tag/v0.63.0)
+
+- [c5fa7253](https://github.com/kubedb/redis/commit/c5fa72539) Prepare for release v0.63.0 (#688)
+- [d625d69a](https://github.com/kubedb/redis/commit/d625d69a2) Add DC-DR (#687)
+
+
+
 ## [kubedb/redis-coordinator](https://github.com/kubedb/redis-coordinator)
 
 ### [v0.49.0](https://github.com/kubedb/redis-coordinator/releases/tag/v0.49.0)

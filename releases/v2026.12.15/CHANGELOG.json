@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:20:18.232759919Z",
+  "release_date": "2026-12-13T18:20:32.096023408Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -761,6 +761,24 @@
             {
               "SHA": "675e230",
               "Subject": "Prepare for release v0.6.0 (#17)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/redis",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "c5fa72539",
+              "Subject": "Prepare for release v0.63.0 (#688)"
+            },
+            {
+              "SHA": "d625d69a2",
+              "Subject": "Add DC-DR (#687)"
             }
           ]
         }

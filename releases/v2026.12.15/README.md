@@ -34,6 +34,14 @@
 
 
 
+## [kubedb/cassandra-medusa-plugin](https://github.com/kubedb/cassandra-medusa-plugin)
+
+### [v0.17.0](https://github.com/kubedb/cassandra-medusa-plugin/releases/tag/v0.17.0)
+
+- [1dd2a500](https://github.com/kubedb/cassandra-medusa-plugin/commit/1dd2a500) Prepare for release v0.17.0 (#51)
+
+
+
 ## [kubedb/clickhouse](https://github.com/kubedb/clickhouse)
 
 ### [v0.25.0](https://github.com/kubedb/clickhouse/releases/tag/v0.25.0)

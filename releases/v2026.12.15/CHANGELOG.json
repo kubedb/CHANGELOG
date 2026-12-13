@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:13:56.696757542Z",
+  "release_date": "2026-12-13T18:14:30.855080356Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -97,6 +97,20 @@
             {
               "SHA": "900ebe38",
               "Subject": "Prepare for release v0.23.0 (#113)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/cassandra-medusa-plugin",
+      "releases": [
+        {
+          "tag": "v0.17.0",
+          "commits": [
+            {
+              "SHA": "1dd2a500",
+              "Subject": "Prepare for release v0.17.0 (#51)"
             }
           ]
         }

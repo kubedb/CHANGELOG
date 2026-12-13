@@ -120,6 +120,14 @@
 
 
 
+## [kubedb/kubedb-verifier](https://github.com/kubedb/kubedb-verifier)
+
+### [v0.21.0](https://github.com/kubedb/kubedb-verifier/releases/tag/v0.21.0)
+
+- [99f36cd0](https://github.com/kubedb/kubedb-verifier/commit/99f36cd0) Prepare for release v0.21.0 (#65)
+
+
+
 ## [kubedb/mariadb-archiver](https://github.com/kubedb/mariadb-archiver)
 
 ### [v0.30.0](https://github.com/kubedb/mariadb-archiver/releases/tag/v0.30.0)

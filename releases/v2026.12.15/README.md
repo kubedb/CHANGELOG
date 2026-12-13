@@ -160,6 +160,14 @@
 
 
 
+## [kubedb/mysql-router-init](https://github.com/kubedb/mysql-router-init)
+
+### [v0.48.0](https://github.com/kubedb/mysql-router-init/releases/tag/v0.48.0)
+
+- [a6567cc](https://github.com/kubedb/mysql-router-init/commit/a6567cc) Prepare for release v0.48.0 (#75)
+
+
+
 ## [kubedb/oracle-coordinator](https://github.com/kubedb/oracle-coordinator)
 
 ### [v0.16.0](https://github.com/kubedb/oracle-coordinator/releases/tag/v0.16.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:15:56.121105085Z",
+  "release_date": "2026-12-13T18:16:02.000632423Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -330,6 +330,20 @@
             {
               "SHA": "b0626818",
               "Subject": "Prepare for release v0.24.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-router-init",
+      "releases": [
+        {
+          "tag": "v0.48.0",
+          "commits": [
+            {
+              "SHA": "a6567cc",
+              "Subject": "Prepare for release v0.48.0 (#75)"
             }
           ]
         }

@@ -95,6 +95,14 @@
 
 
 
+## [kubedb/mariadb-restic-plugin](https://github.com/kubedb/mariadb-restic-plugin)
+
+### [v0.28.0](https://github.com/kubedb/mariadb-restic-plugin/releases/tag/v0.28.0)
+
+- [9f2e49b5](https://github.com/kubedb/mariadb-restic-plugin/commit/9f2e49b5) Prepare for release v0.28.0 (#108)
+
+
+
 ## [kubedb/migrator](https://github.com/kubedb/migrator)
 
 ### [v0.10.0](https://github.com/kubedb/migrator/releases/tag/v0.10.0)

@@ -119,6 +119,14 @@
 
 
 
+## [kubedb/mssqlserver-walg-plugin](https://github.com/kubedb/mssqlserver-walg-plugin)
+
+### [v0.24.0](https://github.com/kubedb/mssqlserver-walg-plugin/releases/tag/v0.24.0)
+
+- [b0626818](https://github.com/kubedb/mssqlserver-walg-plugin/commit/b0626818) Prepare for release v0.24.0 (#74)
+
+
+
 ## [kubedb/percona-xtradb](https://github.com/kubedb/percona-xtradb)
 
 ### [v0.57.0](https://github.com/kubedb/percona-xtradb/releases/tag/v0.57.0)

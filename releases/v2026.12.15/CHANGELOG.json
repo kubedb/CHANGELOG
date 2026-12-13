@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:27:18.387700838Z",
+  "release_date": "2026-12-13T19:43:01.714195935Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -1271,6 +1271,24 @@
             {
               "SHA": "c72cb382",
               "Subject": "Prepare for release v0.28.0 (#101)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/solr-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "44daa1f9",
+              "Subject": "Replace hub command with gh command in script (#28)"
+            },
+            {
+              "SHA": "ec03eb9c",
+              "Subject": "Prepare for release v0.4.0 (#27)"
             }
           ]
         }

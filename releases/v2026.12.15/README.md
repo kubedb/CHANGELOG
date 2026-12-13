@@ -648,6 +648,15 @@
 
 
 
+## [kubedb/solr-backup-plugin](https://github.com/kubedb/solr-backup-plugin)
+
+### [v0.4.0](https://github.com/kubedb/solr-backup-plugin/releases/tag/v0.4.0)
+
+- [44daa1f9](https://github.com/kubedb/solr-backup-plugin/commit/44daa1f9) Replace hub command with gh command in script (#28)
+- [ec03eb9c](https://github.com/kubedb/solr-backup-plugin/commit/ec03eb9c) Prepare for release v0.4.0 (#27)
+
+
+
 ## [kubedb/weaviate](https://github.com/kubedb/weaviate)
 
 ### [v0.11.0](https://github.com/kubedb/weaviate/releases/tag/v0.11.0)

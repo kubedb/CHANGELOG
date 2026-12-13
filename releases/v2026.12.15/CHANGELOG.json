@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:22:01.748675284Z",
+  "release_date": "2026-12-13T18:22:38.753641246Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -606,6 +606,40 @@
             {
               "SHA": "b0626818",
               "Subject": "Prepare for release v0.24.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "929a6f035",
+              "Subject": "Prepare for release v0.63.0 (#795)"
+            },
+            {
+              "SHA": "588a0c532",
+              "Subject": "Log retention from policy (#794)"
+            },
+            {
+              "SHA": "01b7923bd",
+              "Subject": "Default archiver full backup job runAsUser from the DB (#793)"
+            },
+            {
+              "SHA": "c11878e33",
+              "Subject": "DC-DR: MySQL across data centers (per-DC PetSets, spoke delivery, DR status) (#792)"
+            },
+            {
+              "SHA": "12a560fb2",
+              "Subject": "Look up PITR snapshots in the repository namespace (#791)"
+            },
+            {
+              "SHA": "1271b6b53",
+              "Subject": "Fix cross-namespace PITR restore (#790)"
             }
           ]
         }

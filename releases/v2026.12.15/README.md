@@ -301,6 +301,19 @@
 
 
 
+## [kubedb/mysql](https://github.com/kubedb/mysql)
+
+### [v0.63.0](https://github.com/kubedb/mysql/releases/tag/v0.63.0)
+
+- [929a6f03](https://github.com/kubedb/mysql/commit/929a6f035) Prepare for release v0.63.0 (#795)
+- [588a0c53](https://github.com/kubedb/mysql/commit/588a0c532) Log retention from policy (#794)
+- [01b7923b](https://github.com/kubedb/mysql/commit/01b7923bd) Default archiver full backup job runAsUser from the DB (#793)
+- [c11878e3](https://github.com/kubedb/mysql/commit/c11878e33) DC-DR: MySQL across data centers (per-DC PetSets, spoke delivery, DR status) (#792)
+- [12a560fb](https://github.com/kubedb/mysql/commit/12a560fb2) Look up PITR snapshots in the repository namespace (#791)
+- [1271b6b5](https://github.com/kubedb/mysql/commit/1271b6b53) Fix cross-namespace PITR restore (#790)
+
+
+
 ## [kubedb/mysql-archiver](https://github.com/kubedb/mysql-archiver)
 
 ### [v0.31.0](https://github.com/kubedb/mysql-archiver/releases/tag/v0.31.0)

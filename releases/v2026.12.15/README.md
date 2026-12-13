@@ -103,6 +103,14 @@
 
 
 
+## [kubedb/percona-xtradb](https://github.com/kubedb/percona-xtradb)
+
+### [v0.57.0](https://github.com/kubedb/percona-xtradb/releases/tag/v0.57.0)
+
+- [69638361](https://github.com/kubedb/percona-xtradb/commit/696383613) Prepare for release v0.57.0 (#482)
+
+
+
 ## [kubedb/percona-xtradb-coordinator](https://github.com/kubedb/percona-xtradb-coordinator)
 
 ### [v0.43.0](https://github.com/kubedb/percona-xtradb-coordinator/releases/tag/v0.43.0)

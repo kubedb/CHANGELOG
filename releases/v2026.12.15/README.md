@@ -226,6 +226,14 @@
 
 
 
+## [kubedb/kibana](https://github.com/kubedb/kibana)
+
+### [v0.46.0](https://github.com/kubedb/kibana/releases/tag/v0.46.0)
+
+- [c6c3fc99](https://github.com/kubedb/kibana/commit/c6c3fc99) Prepare for release v0.46.0 (#195)
+
+
+
 ## [kubedb/kubedb-manifest-plugin](https://github.com/kubedb/kubedb-manifest-plugin)
 
 ### [v0.33.0](https://github.com/kubedb/kubedb-manifest-plugin/releases/tag/v0.33.0)

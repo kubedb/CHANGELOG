@@ -87,6 +87,14 @@
 
 
 
+## [kubedb/hanadb-coordinator](https://github.com/kubedb/hanadb-coordinator)
+
+### [v0.10.0](https://github.com/kubedb/hanadb-coordinator/releases/tag/v0.10.0)
+
+- [d5f24a77](https://github.com/kubedb/hanadb-coordinator/commit/d5f24a77) Prepare for release v0.10.0 (#28)
+
+
+
 ## [kubedb/mariadb-archiver](https://github.com/kubedb/mariadb-archiver)
 
 ### [v0.30.0](https://github.com/kubedb/mariadb-archiver/releases/tag/v0.30.0)

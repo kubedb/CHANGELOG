@@ -160,3 +160,11 @@
 
 
 
+## [kubedb/singlestore-coordinator](https://github.com/kubedb/singlestore-coordinator)
+
+### [v0.25.0](https://github.com/kubedb/singlestore-coordinator/releases/tag/v0.25.0)
+
+- [fdb07294](https://github.com/kubedb/singlestore-coordinator/commit/fdb07294) Prepare for release v0.25.0 (#86)
+
+
+

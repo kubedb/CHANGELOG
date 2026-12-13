@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:11:17.969662493Z",
+  "release_date": "2026-12-13T18:11:25.635024287Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -345,6 +345,20 @@
             {
               "SHA": "bcf4af07",
               "Subject": "Prepare for release v0.57.0 (#336)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/singlestore-coordinator",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "fdb07294",
+              "Subject": "Prepare for release v0.25.0 (#86)"
             }
           ]
         }

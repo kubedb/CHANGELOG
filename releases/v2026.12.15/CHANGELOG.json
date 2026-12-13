@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:19:59.491947231Z",
+  "release_date": "2026-12-13T18:20:07.967493865Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -306,6 +306,24 @@
             {
               "SHA": "4a7fd049",
               "Subject": "Prepare for release v0.17.0 (#82)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/kubedb-manifest-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "beb8b13e",
+              "Subject": "Prepare for release v0.33.0 (#153)"
+            },
+            {
+              "SHA": "4f963483",
+              "Subject": "Skip the config Secret in Postgres manifest backup when configuration is inline-only (#151)"
             }
           ]
         }

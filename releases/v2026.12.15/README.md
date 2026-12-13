@@ -145,6 +145,15 @@
 
 
 
+## [kubedb/kubedb-manifest-plugin](https://github.com/kubedb/kubedb-manifest-plugin)
+
+### [v0.33.0](https://github.com/kubedb/kubedb-manifest-plugin/releases/tag/v0.33.0)
+
+- [beb8b13e](https://github.com/kubedb/kubedb-manifest-plugin/commit/beb8b13e) Prepare for release v0.33.0 (#153)
+- [4f963483](https://github.com/kubedb/kubedb-manifest-plugin/commit/4f963483) Skip the config Secret in Postgres manifest backup when configuration is inline-only (#151)
+
+
+
 ## [kubedb/kubedb-verifier](https://github.com/kubedb/kubedb-verifier)
 
 ### [v0.21.0](https://github.com/kubedb/kubedb-verifier/releases/tag/v0.21.0)

@@ -282,6 +282,14 @@
 
 
 
+## [kubedb/mariadb-csi-snapshotter-plugin](https://github.com/kubedb/mariadb-csi-snapshotter-plugin)
+
+### [v0.30.0](https://github.com/kubedb/mariadb-csi-snapshotter-plugin/releases/tag/v0.30.0)
+
+- [6ff2f013](https://github.com/kubedb/mariadb-csi-snapshotter-plugin/commit/6ff2f013) Prepare for release v0.30.0 (#91)
+
+
+
 ## [kubedb/mariadb-restic-plugin](https://github.com/kubedb/mariadb-restic-plugin)
 
 ### [v0.28.0](https://github.com/kubedb/mariadb-restic-plugin/releases/tag/v0.28.0)

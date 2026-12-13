@@ -553,6 +553,14 @@
 
 
 
+## [kubedb/proxysql](https://github.com/kubedb/proxysql)
+
+### [v0.57.0](https://github.com/kubedb/proxysql/releases/tag/v0.57.0)
+
+- [d4f5e35f](https://github.com/kubedb/proxysql/commit/d4f5e35f8) Prepare for release v0.57.0 (#459)
+
+
+
 ## [kubedb/qdrant-csi-snapshotter-plugin](https://github.com/kubedb/qdrant-csi-snapshotter-plugin)
 
 ### [v0.2.0](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/releases/tag/v0.2.0)

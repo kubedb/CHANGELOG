@@ -26,6 +26,14 @@
 
 
 
+## [kubedb/cassandra](https://github.com/kubedb/cassandra)
+
+### [v0.23.0](https://github.com/kubedb/cassandra/releases/tag/v0.23.0)
+
+- [900ebe38](https://github.com/kubedb/cassandra/commit/900ebe38) Prepare for release v0.23.0 (#113)
+
+
+
 ## [kubedb/clickhouse](https://github.com/kubedb/clickhouse)
 
 ### [v0.25.0](https://github.com/kubedb/clickhouse/releases/tag/v0.25.0)

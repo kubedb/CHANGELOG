@@ -104,6 +104,14 @@
 
 
 
+## [kubedb/gitops](https://github.com/kubedb/gitops)
+
+### [v0.18.0](https://github.com/kubedb/gitops/releases/tag/v0.18.0)
+
+- [9a1b7874](https://github.com/kubedb/gitops/commit/9a1b7874) Prepare for release v0.18.0 (#103)
+
+
+
 ## [kubedb/hanadb-coordinator](https://github.com/kubedb/hanadb-coordinator)
 
 ### [v0.10.0](https://github.com/kubedb/hanadb-coordinator/releases/tag/v0.10.0)

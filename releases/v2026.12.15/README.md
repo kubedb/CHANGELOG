@@ -374,3 +374,11 @@
 
 
 
+## [kubedb/xtrabackup-restic-plugin](https://github.com/kubedb/xtrabackup-restic-plugin)
+
+### [v0.18.0](https://github.com/kubedb/xtrabackup-restic-plugin/releases/tag/v0.18.0)
+
+- [bb500087](https://github.com/kubedb/xtrabackup-restic-plugin/commit/bb500087) Prepare for release v0.18.0 (#70)
+
+
+

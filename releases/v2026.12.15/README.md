@@ -121,6 +121,14 @@
 
 
 
+## [kubedb/hanadb](https://github.com/kubedb/hanadb)
+
+### [v0.11.0](https://github.com/kubedb/hanadb/releases/tag/v0.11.0)
+
+- [59ad1907](https://github.com/kubedb/hanadb/commit/59ad1907) Prepare for release v0.11.0 (#70)
+
+
+
 ## [kubedb/hanadb-coordinator](https://github.com/kubedb/hanadb-coordinator)
 
 ### [v0.10.0](https://github.com/kubedb/hanadb-coordinator/releases/tag/v0.10.0)

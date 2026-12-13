@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:17:28.323350058Z",
+  "release_date": "2026-12-13T18:17:36.645609108Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -422,6 +422,20 @@
             {
               "SHA": "6bbbd1f9",
               "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#122)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "7df4e445",
+              "Subject": "Prepare for release v0.33.0 (#129)"
             }
           ]
         }

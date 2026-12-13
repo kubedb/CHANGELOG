@@ -210,6 +210,14 @@
 
 
 
+## [kubedb/mysql-restic-plugin](https://github.com/kubedb/mysql-restic-plugin)
+
+### [v0.33.0](https://github.com/kubedb/mysql-restic-plugin/releases/tag/v0.33.0)
+
+- [7df4e445](https://github.com/kubedb/mysql-restic-plugin/commit/7df4e445) Prepare for release v0.33.0 (#129)
+
+
+
 ## [kubedb/mysql-router-init](https://github.com/kubedb/mysql-router-init)
 
 ### [v0.48.0](https://github.com/kubedb/mysql-router-init/releases/tag/v0.48.0)

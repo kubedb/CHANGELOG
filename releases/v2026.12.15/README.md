@@ -665,6 +665,14 @@
 
 
 
+## [kubedb/tests](https://github.com/kubedb/tests)
+
+### [v0.55.0](https://github.com/kubedb/tests/releases/tag/v0.55.0)
+
+- [4e732f5a](https://github.com/kubedb/tests/commit/4e732f5ac) Prepare for release v0.55.0 (#564)
+
+
+
 ## [kubedb/weaviate](https://github.com/kubedb/weaviate)
 
 ### [v0.11.0](https://github.com/kubedb/weaviate/releases/tag/v0.11.0)

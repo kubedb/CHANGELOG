@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:50:18.780272262Z",
+  "release_date": "2026-12-13T19:51:36.71419961Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -1303,6 +1303,20 @@
             {
               "SHA": "ec03eb9c",
               "Subject": "Prepare for release v0.4.0 (#27)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/tests",
+      "releases": [
+        {
+          "tag": "v0.55.0",
+          "commits": [
+            {
+              "SHA": "4e732f5ac",
+              "Subject": "Prepare for release v0.55.0 (#564)"
             }
           ]
         }

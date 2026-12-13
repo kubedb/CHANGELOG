@@ -79,6 +79,14 @@
 
 
 
+## [kubedb/mssql-coordinator](https://github.com/kubedb/mssql-coordinator)
+
+### [v0.25.0](https://github.com/kubedb/mssql-coordinator/releases/tag/v0.25.0)
+
+- [c1eab014](https://github.com/kubedb/mssql-coordinator/commit/c1eab014) Prepare for release v0.25.0 (#89)
+
+
+
 ## [kubedb/mssqlserver-archiver](https://github.com/kubedb/mssqlserver-archiver)
 
 ### [v0.24.0](https://github.com/kubedb/mssqlserver-archiver/releases/tag/v0.24.0)

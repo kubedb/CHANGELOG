@@ -153,6 +153,15 @@
 
 
 
+## [kubedb/mariadb-coordinator](https://github.com/kubedb/mariadb-coordinator)
+
+### [v0.50.0](https://github.com/kubedb/mariadb-coordinator/releases/tag/v0.50.0)
+
+- [a0fa9259](https://github.com/kubedb/mariadb-coordinator/commit/a0fa9259) Prepare for release v0.50.0 (#195)
+- [6d3bf6fd](https://github.com/kubedb/mariadb-coordinator/commit/6d3bf6fd) DC-DR: fail-closed fence, cross-DC Galera channel and safe handover (#194)
+
+
+
 ## [kubedb/mariadb-restic-plugin](https://github.com/kubedb/mariadb-restic-plugin)
 
 ### [v0.28.0](https://github.com/kubedb/mariadb-restic-plugin/releases/tag/v0.28.0)

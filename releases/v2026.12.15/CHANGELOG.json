@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:17:36.645609108Z",
+  "release_date": "2026-12-13T18:18:07.407844861Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -320,6 +320,24 @@
             {
               "SHA": "dfc71a4a",
               "Subject": "Prepare for release v0.30.0 (#111)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.50.0",
+          "commits": [
+            {
+              "SHA": "a0fa9259",
+              "Subject": "Prepare for release v0.50.0 (#195)"
+            },
+            {
+              "SHA": "6d3bf6fd",
+              "Subject": "DC-DR: fail-closed fence, cross-DC Galera channel and safe handover (#194)"
             }
           ]
         }

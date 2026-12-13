@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:18:07.407844861Z",
+  "release_date": "2026-12-13T18:18:15.771043088Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -394,6 +394,24 @@
             {
               "SHA": "c1eab014",
               "Subject": "Prepare for release v0.25.0 (#89)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mssqlserver",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "e413fcb4",
+              "Subject": "Prepare for release v0.25.0 (#167)"
+            },
+            {
+              "SHA": "4402972b",
+              "Subject": "Fix MSSQL log-backup archiver using a stale password after rotate-auth (#165)"
             }
           ]
         }

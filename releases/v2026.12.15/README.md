@@ -194,6 +194,15 @@
 
 
 
+## [kubedb/mssqlserver](https://github.com/kubedb/mssqlserver)
+
+### [v0.25.0](https://github.com/kubedb/mssqlserver/releases/tag/v0.25.0)
+
+- [e413fcb4](https://github.com/kubedb/mssqlserver/commit/e413fcb4) Prepare for release v0.25.0 (#167)
+- [4402972b](https://github.com/kubedb/mssqlserver/commit/4402972b) Fix MSSQL log-backup archiver using a stale password after rotate-auth (#165)
+
+
+
 ## [kubedb/mssqlserver-archiver](https://github.com/kubedb/mssqlserver-archiver)
 
 ### [v0.24.0](https://github.com/kubedb/mssqlserver-archiver/releases/tag/v0.24.0)

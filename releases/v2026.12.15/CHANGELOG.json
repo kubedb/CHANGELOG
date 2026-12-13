@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:18:00.5410177Z",
+  "release_date": "2026-12-13T19:18:30.598476442Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -1185,6 +1185,20 @@
             {
               "SHA": "69c5dd85",
               "Subject": "Prepare for release v0.25.0 (#147)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/zookeeper-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "b3cd1cb0",
+              "Subject": "Prepare for release v0.25.0 (#85)"
             }
           ]
         }

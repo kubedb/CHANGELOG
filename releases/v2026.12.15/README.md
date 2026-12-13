@@ -63,6 +63,14 @@
 
 
 
+## [kubedb/mssqlserver-archiver](https://github.com/kubedb/mssqlserver-archiver)
+
+### [v0.24.0](https://github.com/kubedb/mssqlserver-archiver/releases/tag/v0.24.0)
+
+- [18b6d29](https://github.com/kubedb/mssqlserver-archiver/commit/18b6d29) Prepare for release v0.24.0 (#41)
+
+
+
 ## [kubedb/percona-xtradb-coordinator](https://github.com/kubedb/percona-xtradb-coordinator)
 
 ### [v0.43.0](https://github.com/kubedb/percona-xtradb-coordinator/releases/tag/v0.43.0)

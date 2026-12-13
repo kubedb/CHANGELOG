@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:00:57.672629013Z",
+  "release_date": "2026-12-13T19:01:04.300853017Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -732,6 +732,20 @@
             {
               "SHA": "a6567cc",
               "Subject": "Prepare for release v0.48.0 (#75)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/oracle-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "4021a1f",
+              "Subject": "Prepare for release v0.4.0 (#14)"
             }
           ]
         }

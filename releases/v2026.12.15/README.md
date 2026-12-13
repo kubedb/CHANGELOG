@@ -364,6 +364,14 @@
 
 
 
+## [kubedb/oracle-backup-plugin](https://github.com/kubedb/oracle-backup-plugin)
+
+### [v0.4.0](https://github.com/kubedb/oracle-backup-plugin/releases/tag/v0.4.0)
+
+- [4021a1f](https://github.com/kubedb/oracle-backup-plugin/commit/4021a1f) Prepare for release v0.4.0 (#14)
+
+
+
 ## [kubedb/oracle-coordinator](https://github.com/kubedb/oracle-coordinator)
 
 ### [v0.16.0](https://github.com/kubedb/oracle-coordinator/releases/tag/v0.16.0)

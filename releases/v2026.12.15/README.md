@@ -34,3 +34,12 @@
 
 
 
+## [kubedb/db-client-go](https://github.com/kubedb/db-client-go)
+
+### [v0.25.0](https://github.com/kubedb/db-client-go/releases/tag/v0.25.0)
+
+- [d1b1f158](https://github.com/kubedb/db-client-go/commit/d1b1f158) Prepare for release v0.25.0 (#279)
+- [e49b14b9](https://github.com/kubedb/db-client-go/commit/e49b14b9) Add the Elasticsearch/OpenSearch and RabbitMQ DC-DR clients (#276)
+
+
+

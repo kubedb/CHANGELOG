@@ -42,6 +42,15 @@
 
 
 
+## [kubedb/cli](https://github.com/kubedb/cli)
+
+### [v0.70.0](https://github.com/kubedb/cli/releases/tag/v0.70.0)
+
+- [048ea24a](https://github.com/kubedb/cli/commit/048ea24ae) Prepare for release v0.70.0 (#850)
+- [53bf7a87](https://github.com/kubedb/cli/commit/53bf7a872) Add kubectl dba adopt milvus: adopt a running Milvus in place (#847)
+
+
+
 ## [kubedb/clickhouse](https://github.com/kubedb/clickhouse)
 
 ### [v0.25.0](https://github.com/kubedb/clickhouse/releases/tag/v0.25.0)

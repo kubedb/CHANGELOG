@@ -162,6 +162,20 @@
 
 
 
+## [kubedb/mariadb](https://github.com/kubedb/mariadb)
+
+### [v0.54.0](https://github.com/kubedb/mariadb/releases/tag/v0.54.0)
+
+- [032f914e](https://github.com/kubedb/mariadb/commit/032f914e5) Prepare for release v0.54.0 (#446)
+- [235ee083](https://github.com/kubedb/mariadb/commit/235ee0838) Derive log retention period from the archiver's RetentionPolicy (#444)
+- [221abe48](https://github.com/kubedb/mariadb/commit/221abe48b) Fix nil pointer panic when MariaDBArchiver has no manifestBackup (#445)
+- [0d13ee35](https://github.com/kubedb/mariadb/commit/0d13ee35e) Use the maxscale service template alias for the MaxScale Service (#442)
+- [2471592b](https://github.com/kubedb/mariadb/commit/2471592b5) DC-DR: MariaDB Galera across data centers (per-DC PetSets, spoke delivery, DR status) (#443)
+- [a960ef58](https://github.com/kubedb/mariadb/commit/a960ef583) Look up PITR snapshots in the repository namespace (#441)
+- [9eec1912](https://github.com/kubedb/mariadb/commit/9eec19123) Fix cross-namespace PITR restore (#440)
+
+
+
 ## [kubedb/mariadb-archiver](https://github.com/kubedb/mariadb-archiver)
 
 ### [v0.30.0](https://github.com/kubedb/mariadb-archiver/releases/tag/v0.30.0)

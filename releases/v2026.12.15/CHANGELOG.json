@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:20:07.967493865Z",
+  "release_date": "2026-12-13T18:20:18.232759919Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -338,6 +338,44 @@
             {
               "SHA": "99f36cd0",
               "Subject": "Prepare for release v0.21.0 (#65)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb",
+      "releases": [
+        {
+          "tag": "v0.54.0",
+          "commits": [
+            {
+              "SHA": "032f914e5",
+              "Subject": "Prepare for release v0.54.0 (#446)"
+            },
+            {
+              "SHA": "235ee0838",
+              "Subject": "Derive log retention period from the archiver's RetentionPolicy (#444)"
+            },
+            {
+              "SHA": "221abe48b",
+              "Subject": "Fix nil pointer panic when MariaDBArchiver has no manifestBackup (#445)"
+            },
+            {
+              "SHA": "0d13ee35e",
+              "Subject": "Use the maxscale service template alias for the MaxScale Service (#442)"
+            },
+            {
+              "SHA": "2471592b5",
+              "Subject": "DC-DR: MariaDB Galera across data centers (per-DC PetSets, spoke delivery, DR status) (#443)"
+            },
+            {
+              "SHA": "a960ef583",
+              "Subject": "Look up PITR snapshots in the repository namespace (#441)"
+            },
+            {
+              "SHA": "9eec19123",
+              "Subject": "Fix cross-namespace PITR restore (#440)"
             }
           ]
         }

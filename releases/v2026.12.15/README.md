@@ -224,6 +224,14 @@
 
 
 
+## [kubedb/singlestore](https://github.com/kubedb/singlestore)
+
+### [v0.25.0](https://github.com/kubedb/singlestore/releases/tag/v0.25.0)
+
+- [a31784c8](https://github.com/kubedb/singlestore/commit/a31784c8) Prepare for release v0.25.0 (#152)
+
+
+
 ## [kubedb/singlestore-coordinator](https://github.com/kubedb/singlestore-coordinator)
 
 ### [v0.25.0](https://github.com/kubedb/singlestore-coordinator/releases/tag/v0.25.0)

@@ -96,6 +96,14 @@
 
 
 
+## [kubedb/elasticsearch-restic-plugin](https://github.com/kubedb/elasticsearch-restic-plugin)
+
+### [v0.33.0](https://github.com/kubedb/elasticsearch-restic-plugin/releases/tag/v0.33.0)
+
+- [89303050](https://github.com/kubedb/elasticsearch-restic-plugin/commit/89303050) Prepare for release v0.33.0 (#114)
+
+
+
 ## [kubedb/hanadb-coordinator](https://github.com/kubedb/hanadb-coordinator)
 
 ### [v0.10.0](https://github.com/kubedb/hanadb-coordinator/releases/tag/v0.10.0)

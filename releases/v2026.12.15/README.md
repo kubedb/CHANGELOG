@@ -71,6 +71,14 @@
 
 
 
+## [kubedb/documentdb-coordinator](https://github.com/kubedb/documentdb-coordinator)
+
+### [v0.6.0](https://github.com/kubedb/documentdb-coordinator/releases/tag/v0.6.0)
+
+- [a73012f](https://github.com/kubedb/documentdb-coordinator/commit/a73012f) Prepare for release v0.6.0 (#18)
+
+
+
 ## [kubedb/mariadb-archiver](https://github.com/kubedb/mariadb-archiver)
 
 ### [v0.30.0](https://github.com/kubedb/mariadb-archiver/releases/tag/v0.30.0)

@@ -79,6 +79,17 @@
 
 
 
+## [kubedb/courier](https://github.com/kubedb/courier)
+
+### [v0.10.0](https://github.com/kubedb/courier/releases/tag/v0.10.0)
+
+- [ed0dcbe](https://github.com/kubedb/courier/commit/ed0dcbe) Prepare for release v0.10.0 (#69)
+- [18eb0eb](https://github.com/kubedb/courier/commit/18eb0eb) courier: add ClickHouse Branch engine (distributed) (#40)
+- [6cd6c4f](https://github.com/kubedb/courier/commit/6cd6c4f) courier: add Oracle Branch engine (#36)
+- [c8906e8](https://github.com/kubedb/courier/commit/c8906e8) executor: never retry the MSSQL precheck Job (#68)
+
+
+
 ## [kubedb/crd-manager](https://github.com/kubedb/crd-manager)
 
 ### [v0.25.0](https://github.com/kubedb/crd-manager/releases/tag/v0.25.0)

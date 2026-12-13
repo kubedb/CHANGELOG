@@ -160,6 +160,15 @@
 
 
 
+## [kubedb/mysql-archiver](https://github.com/kubedb/mysql-archiver)
+
+### [v0.31.0](https://github.com/kubedb/mysql-archiver/releases/tag/v0.31.0)
+
+- [e87ada11](https://github.com/kubedb/mysql-archiver/commit/e87ada11) Prepare for release v0.31.0 (#124)
+- [6bbbd1f9](https://github.com/kubedb/mysql-archiver/commit/6bbbd1f9) Use Go 1.27, k8s 1.37 & debian:13 (#122)
+
+
+
 ## [kubedb/mysql-router-init](https://github.com/kubedb/mysql-router-init)
 
 ### [v0.48.0](https://github.com/kubedb/mysql-router-init/releases/tag/v0.48.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:16:02.000632423Z",
+  "release_date": "2026-12-13T18:16:12.070497092Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -330,6 +330,24 @@
             {
               "SHA": "b0626818",
               "Subject": "Prepare for release v0.24.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-archiver",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "e87ada11",
+              "Subject": "Prepare for release v0.31.0 (#124)"
+            },
+            {
+              "SHA": "6bbbd1f9",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#122)"
             }
           ]
         }

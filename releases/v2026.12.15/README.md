@@ -1,6 +1,14 @@
 # KubeDB v2026.12.15 (2026-12-13)
 
 
+## [kubedb/aerospike](https://github.com/kubedb/aerospike)
+
+### [v0.6.0](https://github.com/kubedb/aerospike/releases/tag/v0.6.0)
+
+- [0fa207d0](https://github.com/kubedb/aerospike/commit/0fa207d0) Prepare for release v0.6.0 (#21)
+
+
+
 ## [kubedb/apimachinery](https://github.com/kubedb/apimachinery)
 
 ### [v0.70.0](https://github.com/kubedb/apimachinery/releases/tag/v0.70.0)

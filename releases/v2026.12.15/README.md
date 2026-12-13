@@ -135,6 +135,15 @@
 
 
 
+## [kubedb/oracle-coordinator](https://github.com/kubedb/oracle-coordinator)
+
+### [v0.16.0](https://github.com/kubedb/oracle-coordinator/releases/tag/v0.16.0)
+
+- [ce85e0fe](https://github.com/kubedb/oracle-coordinator/commit/ce85e0fe) Prepare for release v0.16.0 (#52)
+- [f9d0894a](https://github.com/kubedb/oracle-coordinator/commit/f9d0894a) Re-bootstrap Data Guard on a volume cloned from another petset (#51)
+
+
+
 ## [kubedb/percona-xtradb](https://github.com/kubedb/percona-xtradb)
 
 ### [v0.57.0](https://github.com/kubedb/percona-xtradb/releases/tag/v0.57.0)

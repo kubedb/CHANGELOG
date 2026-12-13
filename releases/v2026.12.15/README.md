@@ -360,6 +360,14 @@
 
 
 
+## [kubedb/pgpool](https://github.com/kubedb/pgpool)
+
+### [v0.25.0](https://github.com/kubedb/pgpool/releases/tag/v0.25.0)
+
+- [feb9d9cd](https://github.com/kubedb/pgpool/commit/feb9d9cd) Prepare for release v0.25.0 (#158)
+
+
+
 ## [kubedb/postgres](https://github.com/kubedb/postgres)
 
 ### [v0.70.0](https://github.com/kubedb/postgres/releases/tag/v0.70.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:22:46.7592132Z",
+  "release_date": "2026-12-13T18:22:55.276189077Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -658,6 +658,24 @@
             {
               "SHA": "6bbbd1f9",
               "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#122)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-coordinator",
+      "releases": [
+        {
+          "tag": "v0.48.0",
+          "commits": [
+            {
+              "SHA": "c1ef7459",
+              "Subject": "Prepare for release v0.48.0 (#199)"
+            },
+            {
+              "SHA": "d8874520",
+              "Subject": "Add DC-DR support (#198)"
             }
           ]
         }

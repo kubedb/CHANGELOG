@@ -323,6 +323,15 @@
 
 
 
+## [kubedb/mysql-coordinator](https://github.com/kubedb/mysql-coordinator)
+
+### [v0.48.0](https://github.com/kubedb/mysql-coordinator/releases/tag/v0.48.0)
+
+- [c1ef7459](https://github.com/kubedb/mysql-coordinator/commit/c1ef7459) Prepare for release v0.48.0 (#199)
+- [d8874520](https://github.com/kubedb/mysql-coordinator/commit/d8874520) Add DC-DR support (#198)
+
+
+
 ## [kubedb/mysql-csi-snapshotter-plugin](https://github.com/kubedb/mysql-csi-snapshotter-plugin)
 
 ### [v0.31.0](https://github.com/kubedb/mysql-csi-snapshotter-plugin/releases/tag/v0.31.0)

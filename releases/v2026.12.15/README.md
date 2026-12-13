@@ -26,6 +26,19 @@
 
 
 
+## [kubedb/clickhouse](https://github.com/kubedb/clickhouse)
+
+### [v0.25.0](https://github.com/kubedb/clickhouse/releases/tag/v0.25.0)
+
+- [28973b17](https://github.com/kubedb/clickhouse/commit/28973b17) Prepare for release v0.25.0 (#149)
+- [8d2f9b22](https://github.com/kubedb/clickhouse/commit/8d2f9b22) Fix DB NotReady issue when DisableSecurity is True (#148)
+- [1528aa9e](https://github.com/kubedb/clickhouse/commit/1528aa9e) Pin the shared DC-DR apimachinery (dc-dr-shared d43b8711) (#147)
+- [d0063166](https://github.com/kubedb/clickhouse/commit/d0063166) Add branched mode for KubeDB Courier Branch (#121)
+- [053d452a](https://github.com/kubedb/clickhouse/commit/053d452a) Look up PITR snapshots in the repository namespace (#146)
+- [6c6d1c82](https://github.com/kubedb/clickhouse/commit/6c6d1c82) Set snapshot namespace in PITR RestoreSession data source (#145)
+
+
+
 ## [kubedb/clickhouse-coordinator](https://github.com/kubedb/clickhouse-coordinator)
 
 ### [v0.2.0](https://github.com/kubedb/clickhouse-coordinator/releases/tag/v0.2.0)

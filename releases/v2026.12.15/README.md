@@ -192,3 +192,11 @@
 
 
 
+## [kubedb/singlestore-restic-plugin](https://github.com/kubedb/singlestore-restic-plugin)
+
+### [v0.28.0](https://github.com/kubedb/singlestore-restic-plugin/releases/tag/v0.28.0)
+
+- [c72cb382](https://github.com/kubedb/singlestore-restic-plugin/commit/c72cb382) Prepare for release v0.28.0 (#101)
+
+
+

@@ -506,6 +506,14 @@
 
 
 
+## [kubedb/pgbouncer](https://github.com/kubedb/pgbouncer)
+
+### [v0.57.0](https://github.com/kubedb/pgbouncer/releases/tag/v0.57.0)
+
+- [c7a30710](https://github.com/kubedb/pgbouncer/commit/c7a307106) Prepare for release v0.57.0 (#437)
+
+
+
 ## [kubedb/pgpool](https://github.com/kubedb/pgpool)
 
 ### [v0.25.0](https://github.com/kubedb/pgpool/releases/tag/v0.25.0)

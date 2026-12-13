@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:52:25.815093628Z",
+  "release_date": "2026-12-13T19:52:41.208538771Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -994,6 +994,20 @@
             {
               "SHA": "65cf4f01",
               "Subject": "Postgres DC-DR: all coordinator changes in one branch (#299)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/pgbouncer",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "c7a307106",
+              "Subject": "Prepare for release v0.57.0 (#437)"
             }
           ]
         }

@@ -131,6 +131,18 @@
 
 
 
+## [kubedb/qdrant-csi-snapshotter-plugin](https://github.com/kubedb/qdrant-csi-snapshotter-plugin)
+
+### [v0.2.0](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/releases/tag/v0.2.0)
+
+- [ae0059a](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/commit/ae0059a) Prepare for release v0.2.0 (#5)
+- [502c20b](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/commit/502c20b) Snapshot Backup Qdrant With Kubestash (#1)
+- [4b27858](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/commit/4b27858) Use Go 1.27, k8s 1.37 & debian:13 (#4)
+- [709ab7b](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/commit/709ab7b) Configure dependabot refresh schedule (#3)
+- [0a68a59](https://github.com/kubedb/qdrant-csi-snapshotter-plugin/commit/0a68a59) Configure dependabot refresh schedule (#2)
+
+
+
 ## [kubedb/redis-coordinator](https://github.com/kubedb/redis-coordinator)
 
 ### [v0.49.0](https://github.com/kubedb/redis-coordinator/releases/tag/v0.49.0)

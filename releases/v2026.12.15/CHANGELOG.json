@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:10:58.940469991Z",
+  "release_date": "2026-12-13T18:11:17.969662493Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -285,6 +285,36 @@
         {
           "tag": "v0.31.0",
           "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/qdrant-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": [
+            {
+              "SHA": "ae0059a",
+              "Subject": "Prepare for release v0.2.0 (#5)"
+            },
+            {
+              "SHA": "502c20b",
+              "Subject": "Snapshot Backup Qdrant With Kubestash (#1)"
+            },
+            {
+              "SHA": "4b27858",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#4)"
+            },
+            {
+              "SHA": "709ab7b",
+              "Subject": "Configure dependabot refresh schedule (#3)"
+            },
+            {
+              "SHA": "0a68a59",
+              "Subject": "Configure dependabot refresh schedule (#2)"
+            }
+          ]
         }
       ]
     },

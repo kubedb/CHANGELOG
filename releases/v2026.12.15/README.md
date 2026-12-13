@@ -57,3 +57,10 @@
 
 
 
+## [kubedb/provider-azure](https://github.com/kubedb/provider-azure)
+
+### [v0.31.0](https://github.com/kubedb/provider-azure/releases/tag/v0.31.0)
+
+
+
+

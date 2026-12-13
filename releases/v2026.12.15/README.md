@@ -257,6 +257,14 @@
 
 
 
+## [kubedb/milvus-archiver](https://github.com/kubedb/milvus-archiver)
+
+### [v0.4.0](https://github.com/kubedb/milvus-archiver/releases/tag/v0.4.0)
+
+- [1cecd9b](https://github.com/kubedb/milvus-archiver/commit/1cecd9b) Prepare for release v0.4.0 (#11)
+
+
+
 ## [kubedb/mongodb](https://github.com/kubedb/mongodb)
 
 ### [v0.63.0](https://github.com/kubedb/mongodb/releases/tag/v0.63.0)

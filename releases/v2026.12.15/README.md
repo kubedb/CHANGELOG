@@ -145,6 +145,15 @@
 
 
 
+## [kubedb/elasticsearch](https://github.com/kubedb/elasticsearch)
+
+### [v0.70.0](https://github.com/kubedb/elasticsearch/releases/tag/v0.70.0)
+
+- [a7695258](https://github.com/kubedb/elasticsearch/commit/a76952581) Prepare for release v0.70.0 (#846)
+- [ce70cb73](https://github.com/kubedb/elasticsearch/commit/ce70cb730) Add Elasticsearch cross data center disaster recovery (DC-DR) substrate (#823)
+
+
+
 ## [kubedb/elasticsearch-coordinator](https://github.com/kubedb/elasticsearch-coordinator)
 
 ### [v0.2.0](https://github.com/kubedb/elasticsearch-coordinator/releases/tag/v0.2.0)

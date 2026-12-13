@@ -217,6 +217,17 @@
 
 
 
+## [kubedb/mongodb](https://github.com/kubedb/mongodb)
+
+### [v0.63.0](https://github.com/kubedb/mongodb/releases/tag/v0.63.0)
+
+- [21bf5178](https://github.com/kubedb/mongodb/commit/21bf5178e) Prepare for release v0.63.0 (#797)
+- [8cb57116](https://github.com/kubedb/mongodb/commit/8cb571168) Resume health check when a parallel ops task fails (#796)
+- [7ed0b372](https://github.com/kubedb/mongodb/commit/7ed0b3729) Fail the ops request when a parallel task hits its timeout (#795)
+- [a21d668e](https://github.com/kubedb/mongodb/commit/a21d668e7) Copy restore storage credential Secret into the DB namespace for oplog restore (#794)
+
+
+
 ## [kubedb/mongodb-csi-snapshotter-plugin](https://github.com/kubedb/mongodb-csi-snapshotter-plugin)
 
 ### [v0.31.0](https://github.com/kubedb/mongodb-csi-snapshotter-plugin/releases/tag/v0.31.0)

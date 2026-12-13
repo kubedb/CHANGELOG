@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:20:40.020044969Z",
+  "release_date": "2026-12-13T18:21:24.499319117Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -450,6 +450,32 @@
             {
               "SHA": "6831b06a",
               "Subject": "Prepare for release v0.10.0 (#62)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mongodb",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "21bf5178e",
+              "Subject": "Prepare for release v0.63.0 (#797)"
+            },
+            {
+              "SHA": "8cb571168",
+              "Subject": "Resume health check when a parallel ops task fails (#796)"
+            },
+            {
+              "SHA": "7ed0b3729",
+              "Subject": "Fail the ops request when a parallel task hits its timeout (#795)"
+            },
+            {
+              "SHA": "a21d668e7",
+              "Subject": "Copy restore storage credential Secret into the DB namespace for oplog restore (#794)"
             }
           ]
         }

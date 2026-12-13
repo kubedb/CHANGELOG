@@ -111,6 +111,14 @@
 
 
 
+## [kubedb/memcached](https://github.com/kubedb/memcached)
+
+### [v0.64.0](https://github.com/kubedb/memcached/releases/tag/v0.64.0)
+
+- [e95e1cb9](https://github.com/kubedb/memcached/commit/e95e1cb99) Prepare for release v0.64.0 (#563)
+
+
+
 ## [kubedb/migrator](https://github.com/kubedb/migrator)
 
 ### [v0.10.0](https://github.com/kubedb/migrator/releases/tag/v0.10.0)

@@ -480,6 +480,14 @@
 
 
 
+## [kubedb/redis-restic-plugin](https://github.com/kubedb/redis-restic-plugin)
+
+### [v0.33.0](https://github.com/kubedb/redis-restic-plugin/releases/tag/v0.33.0)
+
+- [11858e57](https://github.com/kubedb/redis-restic-plugin/commit/11858e57) Prepare for release v0.33.0 (#122)
+
+
+
 ## [kubedb/replication-mode-detector](https://github.com/kubedb/replication-mode-detector)
 
 ### [v0.57.0](https://github.com/kubedb/replication-mode-detector/releases/tag/v0.57.0)

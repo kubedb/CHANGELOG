@@ -494,6 +494,15 @@
 
 
 
+## [kubedb/rabbitmq](https://github.com/kubedb/rabbitmq)
+
+### [v0.25.0](https://github.com/kubedb/rabbitmq/releases/tag/v0.25.0)
+
+- [b54d509b](https://github.com/kubedb/rabbitmq/commit/b54d509b) Prepare for release v0.25.0 (#162)
+- [8e207181](https://github.com/kubedb/rabbitmq/commit/8e207181) Add CI-gated RabbitMQ DC-DR operator substrate (#143)
+
+
+
 ## [kubedb/redis](https://github.com/kubedb/redis)
 
 ### [v0.63.0](https://github.com/kubedb/redis/releases/tag/v0.63.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:01:42.729212739Z",
+  "release_date": "2026-12-13T19:02:36.592123753Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -979,6 +979,24 @@
             {
               "SHA": "675e230",
               "Subject": "Prepare for release v0.6.0 (#17)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/rabbitmq",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "b54d509b",
+              "Subject": "Prepare for release v0.25.0 (#162)"
+            },
+            {
+              "SHA": "8e207181",
+              "Subject": "Add CI-gated RabbitMQ DC-DR operator substrate (#143)"
             }
           ]
         }

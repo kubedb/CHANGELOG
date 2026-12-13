@@ -421,6 +421,14 @@
 
 
 
+## [kubedb/neo4j](https://github.com/kubedb/neo4j)
+
+### [v0.11.0](https://github.com/kubedb/neo4j/releases/tag/v0.11.0)
+
+- [f2af4dc9](https://github.com/kubedb/neo4j/commit/f2af4dc9) Prepare for release v0.11.0 (#74)
+
+
+
 ## [kubedb/oracle](https://github.com/kubedb/oracle)
 
 ### [v0.16.0](https://github.com/kubedb/oracle/releases/tag/v0.16.0)

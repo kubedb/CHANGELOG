@@ -137,6 +137,14 @@
 
 
 
+## [kubedb/hazelcast](https://github.com/kubedb/hazelcast)
+
+### [v0.16.0](https://github.com/kubedb/hazelcast/releases/tag/v0.16.0)
+
+- [09d47a95](https://github.com/kubedb/hazelcast/commit/09d47a95) Prepare for release v0.16.0 (#74)
+
+
+
 ## [kubedb/ignite](https://github.com/kubedb/ignite)
 
 ### [v0.17.0](https://github.com/kubedb/ignite/releases/tag/v0.17.0)

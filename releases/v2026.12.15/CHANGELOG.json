@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:22:38.753641246Z",
+  "release_date": "2026-12-13T18:22:46.7592132Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -658,6 +658,20 @@
             {
               "SHA": "6bbbd1f9",
               "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#122)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "6c35c01d",
+              "Subject": "Prepare for release v0.31.0 (#93)"
             }
           ]
         }

@@ -323,6 +323,14 @@
 
 
 
+## [kubedb/mysql-csi-snapshotter-plugin](https://github.com/kubedb/mysql-csi-snapshotter-plugin)
+
+### [v0.31.0](https://github.com/kubedb/mysql-csi-snapshotter-plugin/releases/tag/v0.31.0)
+
+- [6c35c01d](https://github.com/kubedb/mysql-csi-snapshotter-plugin/commit/6c35c01d) Prepare for release v0.31.0 (#93)
+
+
+
 ## [kubedb/mysql-restic-plugin](https://github.com/kubedb/mysql-restic-plugin)
 
 ### [v0.33.0](https://github.com/kubedb/mysql-restic-plugin/releases/tag/v0.33.0)

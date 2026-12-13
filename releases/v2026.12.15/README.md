@@ -298,6 +298,16 @@
 
 
 
+## [kubedb/milvus](https://github.com/kubedb/milvus)
+
+### [v0.11.0](https://github.com/kubedb/milvus/releases/tag/v0.11.0)
+
+- [3ba1c117](https://github.com/kubedb/milvus/commit/3ba1c117) Prepare for release v0.11.0 (#94)
+- [8b6dc017](https://github.com/kubedb/milvus/commit/8b6dc017) Add DC-DR for Milvus (#91)
+- [fb416e08](https://github.com/kubedb/milvus/commit/fb416e08) Surface a missing Etcd CRD for internal meta storage as an event and condition (#92)
+
+
+
 ## [kubedb/milvus-archiver](https://github.com/kubedb/milvus-archiver)
 
 ### [v0.4.0](https://github.com/kubedb/milvus-archiver/releases/tag/v0.4.0)

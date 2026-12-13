@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:26:18.845514326Z",
+  "release_date": "2026-12-13T19:27:18.387700838Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -594,6 +594,28 @@
             {
               "SHA": "6831b06a",
               "Subject": "Prepare for release v0.10.0 (#62)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/milvus",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "3ba1c117",
+              "Subject": "Prepare for release v0.11.0 (#94)"
+            },
+            {
+              "SHA": "8b6dc017",
+              "Subject": "Add DC-DR for Milvus (#91)"
+            },
+            {
+              "SHA": "fb416e08",
+              "Subject": "Surface a missing Etcd CRD for internal meta storage as an event and condition (#92)"
             }
           ]
         }

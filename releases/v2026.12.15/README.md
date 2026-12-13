@@ -194,6 +194,14 @@
 
 
 
+## [kubedb/mongodb-restic-plugin](https://github.com/kubedb/mongodb-restic-plugin)
+
+### [v0.33.0](https://github.com/kubedb/mongodb-restic-plugin/releases/tag/v0.33.0)
+
+- [99147821](https://github.com/kubedb/mongodb-restic-plugin/commit/99147821) Prepare for release v0.33.0 (#143)
+
+
+
 ## [kubedb/mssql-coordinator](https://github.com/kubedb/mssql-coordinator)
 
 ### [v0.25.0](https://github.com/kubedb/mssql-coordinator/releases/tag/v0.25.0)

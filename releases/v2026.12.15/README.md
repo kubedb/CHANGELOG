@@ -113,6 +113,14 @@
 
 
 
+## [kubedb/documentdb-csi-snapshotter-plugin](https://github.com/kubedb/documentdb-csi-snapshotter-plugin)
+
+### [v0.4.0](https://github.com/kubedb/documentdb-csi-snapshotter-plugin/releases/tag/v0.4.0)
+
+- [49f6654](https://github.com/kubedb/documentdb-csi-snapshotter-plugin/commit/49f6654) Prepare for release v0.4.0 (#4)
+
+
+
 ## [kubedb/druid](https://github.com/kubedb/druid)
 
 ### [v0.25.0](https://github.com/kubedb/druid/releases/tag/v0.25.0)

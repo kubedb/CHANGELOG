@@ -26,3 +26,11 @@
 
 
 
+## [kubedb/crd-manager](https://github.com/kubedb/crd-manager)
+
+### [v0.25.0](https://github.com/kubedb/crd-manager/releases/tag/v0.25.0)
+
+- [3296a50b](https://github.com/kubedb/crd-manager/commit/3296a50b) Prepare for release v0.25.0 (#164)
+
+
+

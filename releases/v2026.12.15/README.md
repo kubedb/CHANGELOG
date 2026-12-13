@@ -72,6 +72,14 @@
 
 
 
+## [kubedb/clickhouse-backup-plugin](https://github.com/kubedb/clickhouse-backup-plugin)
+
+### [v0.7.0](https://github.com/kubedb/clickhouse-backup-plugin/releases/tag/v0.7.0)
+
+- [e39d4f14](https://github.com/kubedb/clickhouse-backup-plugin/commit/e39d4f14) Prepare for release v0.7.0 (#40)
+
+
+
 ## [kubedb/clickhouse-coordinator](https://github.com/kubedb/clickhouse-coordinator)
 
 ### [v0.2.0](https://github.com/kubedb/clickhouse-coordinator/releases/tag/v0.2.0)

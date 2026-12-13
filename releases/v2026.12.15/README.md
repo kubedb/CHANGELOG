@@ -96,6 +96,14 @@
 
 
 
+## [kubedb/db2](https://github.com/kubedb/db2)
+
+### [v0.11.0](https://github.com/kubedb/db2/releases/tag/v0.11.0)
+
+- [7dbd376b](https://github.com/kubedb/db2/commit/7dbd376b) Prepare for release v0.11.0 (#49)
+
+
+
 ## [kubedb/db2-coordinator](https://github.com/kubedb/db2-coordinator)
 
 ### [v0.11.0](https://github.com/kubedb/db2-coordinator/releases/tag/v0.11.0)

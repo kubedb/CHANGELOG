@@ -145,6 +145,14 @@
 
 
 
+## [kubedb/elasticsearch-coordinator](https://github.com/kubedb/elasticsearch-coordinator)
+
+### [v0.2.0](https://github.com/kubedb/elasticsearch-coordinator/releases/tag/v0.2.0)
+
+- [0c525c43](https://github.com/kubedb/elasticsearch-coordinator/commit/0c525c43) Prepare for release v0.2.0 (#3)
+
+
+
 ## [kubedb/elasticsearch-restic-plugin](https://github.com/kubedb/elasticsearch-restic-plugin)
 
 ### [v0.33.0](https://github.com/kubedb/elasticsearch-restic-plugin/releases/tag/v0.33.0)

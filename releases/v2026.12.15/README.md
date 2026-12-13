@@ -100,3 +100,11 @@
 
 
 
+## [kubedb/replication-mode-detector](https://github.com/kubedb/replication-mode-detector)
+
+### [v0.57.0](https://github.com/kubedb/replication-mode-detector/releases/tag/v0.57.0)
+
+- [bcf4af07](https://github.com/kubedb/replication-mode-detector/commit/bcf4af07) Prepare for release v0.57.0 (#336)
+
+
+

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:09:13.108141971Z",
+  "release_date": "2026-12-13T18:09:50.141259997Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -213,6 +213,20 @@
             {
               "SHA": "07b20f01",
               "Subject": "Add DC-DR (#174)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/replication-mode-detector",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "bcf4af07",
+              "Subject": "Prepare for release v0.57.0 (#336)"
             }
           ]
         }

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:10:48.303542675Z",
+  "release_date": "2026-12-13T18:10:58.940469991Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -230,6 +230,32 @@
             {
               "SHA": "e3bd068cb",
               "Subject": "Set repository namespace in PITR RestoreSession data source (#969)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres-archiver",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "b793074a",
+              "Subject": "Prepare for release v0.31.0 (#133)"
+            },
+            {
+              "SHA": "330e1223",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#132)"
+            },
+            {
+              "SHA": "d8af85ee",
+              "Subject": "Postgres DC-DR: WAL archiving changes on current master (#129)"
+            },
+            {
+              "SHA": "316e1c8c",
+              "Subject": "Add Postgres 19 (#130)"
             }
           ]
         }

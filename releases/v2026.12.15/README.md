@@ -99,6 +99,17 @@
 
 
 
+## [kubedb/postgres-archiver](https://github.com/kubedb/postgres-archiver)
+
+### [v0.31.0](https://github.com/kubedb/postgres-archiver/releases/tag/v0.31.0)
+
+- [b793074a](https://github.com/kubedb/postgres-archiver/commit/b793074a) Prepare for release v0.31.0 (#133)
+- [330e1223](https://github.com/kubedb/postgres-archiver/commit/330e1223) Use Go 1.27, k8s 1.37 & debian:13 (#132)
+- [d8af85ee](https://github.com/kubedb/postgres-archiver/commit/d8af85ee) Postgres DC-DR: WAL archiving changes on current master (#129)
+- [316e1c8c](https://github.com/kubedb/postgres-archiver/commit/316e1c8c) Add Postgres 19 (#130)
+
+
+
 ## [kubedb/provider-aws](https://github.com/kubedb/provider-aws)
 
 ### [v0.31.0](https://github.com/kubedb/provider-aws/releases/tag/v0.31.0)

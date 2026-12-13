@@ -564,6 +564,14 @@
 
 
 
+## [kubedb/rabbitmq-coordinator](https://github.com/kubedb/rabbitmq-coordinator)
+
+### [v0.2.0](https://github.com/kubedb/rabbitmq-coordinator/releases/tag/v0.2.0)
+
+- [3d33896](https://github.com/kubedb/rabbitmq-coordinator/commit/3d33896) Prepare for release v0.2.0 (#4)
+
+
+
 ## [kubedb/redis](https://github.com/kubedb/redis)
 
 ### [v0.63.0](https://github.com/kubedb/redis/releases/tag/v0.63.0)

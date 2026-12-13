@@ -137,6 +137,14 @@
 
 
 
+## [kubedb/etcd](https://github.com/kubedb/etcd)
+
+### [v0.4.0](https://github.com/kubedb/etcd/releases/tag/v0.4.0)
+
+- [e3c8a265](https://github.com/kubedb/etcd/commit/e3c8a265) Prepare for release v0.4.0 (#14)
+
+
+
 ## [kubedb/gitops](https://github.com/kubedb/gitops)
 
 ### [v0.18.0](https://github.com/kubedb/gitops/releases/tag/v0.18.0)

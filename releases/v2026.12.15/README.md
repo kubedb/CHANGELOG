@@ -399,6 +399,14 @@
 
 
 
+## [kubedb/weaviate](https://github.com/kubedb/weaviate)
+
+### [v0.11.0](https://github.com/kubedb/weaviate/releases/tag/v0.11.0)
+
+- [49657ec6](https://github.com/kubedb/weaviate/commit/49657ec6) Prepare for release v0.11.0 (#67)
+
+
+
 ## [kubedb/xtrabackup-restic-plugin](https://github.com/kubedb/xtrabackup-restic-plugin)
 
 ### [v0.18.0](https://github.com/kubedb/xtrabackup-restic-plugin/releases/tag/v0.18.0)

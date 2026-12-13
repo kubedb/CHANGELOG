@@ -137,6 +137,14 @@
 
 
 
+## [kubedb/ignite](https://github.com/kubedb/ignite)
+
+### [v0.17.0](https://github.com/kubedb/ignite/releases/tag/v0.17.0)
+
+- [4a7fd049](https://github.com/kubedb/ignite/commit/4a7fd049) Prepare for release v0.17.0 (#82)
+
+
+
 ## [kubedb/kubedb-verifier](https://github.com/kubedb/kubedb-verifier)
 
 ### [v0.21.0](https://github.com/kubedb/kubedb-verifier/releases/tag/v0.21.0)

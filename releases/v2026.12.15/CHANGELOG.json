@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:18:23.397593041Z",
+  "release_date": "2026-12-13T18:18:51.471179564Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -292,6 +292,20 @@
             {
               "SHA": "d5f24a77",
               "Subject": "Prepare for release v0.10.0 (#28)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/ignite",
+      "releases": [
+        {
+          "tag": "v0.17.0",
+          "commits": [
+            {
+              "SHA": "4a7fd049",
+              "Subject": "Prepare for release v0.17.0 (#82)"
             }
           ]
         }

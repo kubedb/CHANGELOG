@@ -528,3 +528,11 @@
 
 
 
+## [kubedb/zookeeper](https://github.com/kubedb/zookeeper)
+
+### [v0.25.0](https://github.com/kubedb/zookeeper/releases/tag/v0.25.0)
+
+- [69c5dd85](https://github.com/kubedb/zookeeper/commit/69c5dd85) Prepare for release v0.25.0 (#147)
+
+
+

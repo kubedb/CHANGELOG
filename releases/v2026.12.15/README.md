@@ -50,6 +50,18 @@
 
 
 
+## [kubedb/postgres](https://github.com/kubedb/postgres)
+
+### [v0.70.0](https://github.com/kubedb/postgres/releases/tag/v0.70.0)
+
+- [bbf56a0e](https://github.com/kubedb/postgres/commit/bbf56a0e6) Prepare for release v0.70.0 (#975)
+- [b89b7a7c](https://github.com/kubedb/postgres/commit/b89b7a7c7) Enable the exporter stat_checkpointer collector for PostgreSQL 17+ (#971)
+- [a0d3727d](https://github.com/kubedb/postgres/commit/a0d3727de) Postgres DC-DR: all ops, monitoring and backup changes in one branch (#970)
+- [b86f6cca](https://github.com/kubedb/postgres/commit/b86f6cca8) Derive log retention period from the archiver's RetentionPolicy (#974)
+- [e3bd068c](https://github.com/kubedb/postgres/commit/e3bd068cb) Set repository namespace in PITR RestoreSession data source (#969)
+
+
+
 ## [kubedb/provider-aws](https://github.com/kubedb/provider-aws)
 
 ### [v0.31.0](https://github.com/kubedb/provider-aws/releases/tag/v0.31.0)

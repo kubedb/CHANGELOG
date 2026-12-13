@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:06:52.03681055Z",
+  "release_date": "2026-12-13T18:09:03.333362902Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -124,6 +124,36 @@
             {
               "SHA": "e49b14b9",
               "Subject": "Add the Elasticsearch/OpenSearch and RabbitMQ DC-DR clients (#276)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "bbf56a0e6",
+              "Subject": "Prepare for release v0.70.0 (#975)"
+            },
+            {
+              "SHA": "b89b7a7c7",
+              "Subject": "Enable the exporter stat_checkpointer collector for PostgreSQL 17+ (#971)"
+            },
+            {
+              "SHA": "a0d3727de",
+              "Subject": "Postgres DC-DR: all ops, monitoring and backup changes in one branch (#970)"
+            },
+            {
+              "SHA": "b86f6cca8",
+              "Subject": "Derive log retention period from the archiver's RetentionPolicy (#974)"
+            },
+            {
+              "SHA": "e3bd068cb",
+              "Subject": "Set repository namespace in PITR RestoreSession data source (#969)"
             }
           ]
         }

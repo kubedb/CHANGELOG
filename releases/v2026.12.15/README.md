@@ -26,6 +26,13 @@
 
 
 
+## [kubedb/clickhouse-coordinator](https://github.com/kubedb/clickhouse-coordinator)
+
+### [v0.2.0](https://github.com/kubedb/clickhouse-coordinator/releases/tag/v0.2.0)
+
+
+
+
 ## [kubedb/crd-manager](https://github.com/kubedb/crd-manager)
 
 ### [v0.25.0](https://github.com/kubedb/crd-manager/releases/tag/v0.25.0)

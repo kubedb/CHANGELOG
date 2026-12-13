@@ -96,6 +96,14 @@
 
 
 
+## [kubedb/db2-coordinator](https://github.com/kubedb/db2-coordinator)
+
+### [v0.11.0](https://github.com/kubedb/db2-coordinator/releases/tag/v0.11.0)
+
+- [e5c8b65](https://github.com/kubedb/db2-coordinator/commit/e5c8b65) Prepare for release v0.11.0 (#26)
+
+
+
 ## [kubedb/documentdb](https://github.com/kubedb/documentdb)
 
 ### [v0.7.0](https://github.com/kubedb/documentdb/releases/tag/v0.7.0)

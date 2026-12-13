@@ -232,6 +232,14 @@
 
 
 
+## [kubedb/qdrant-restic-plugin](https://github.com/kubedb/qdrant-restic-plugin)
+
+### [v0.6.0](https://github.com/kubedb/qdrant-restic-plugin/releases/tag/v0.6.0)
+
+- [675e230](https://github.com/kubedb/qdrant-restic-plugin/commit/675e230) Prepare for release v0.6.0 (#17)
+
+
+
 ## [kubedb/redis-coordinator](https://github.com/kubedb/redis-coordinator)
 
 ### [v0.49.0](https://github.com/kubedb/redis-coordinator/releases/tag/v0.49.0)

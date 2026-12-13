@@ -178,6 +178,14 @@
 
 
 
+## [kubedb/etcd-restic-plugin](https://github.com/kubedb/etcd-restic-plugin)
+
+### [v0.4.0](https://github.com/kubedb/etcd-restic-plugin/releases/tag/v0.4.0)
+
+- [122a491](https://github.com/kubedb/etcd-restic-plugin/commit/122a491) Prepare for release v0.4.0 (#6)
+
+
+
 ## [kubedb/gitops](https://github.com/kubedb/gitops)
 
 ### [v0.18.0](https://github.com/kubedb/gitops/releases/tag/v0.18.0)

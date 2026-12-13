@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:18:51.471179564Z",
+  "release_date": "2026-12-13T18:19:11.543220772Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -546,6 +546,24 @@
             {
               "SHA": "0310d5cd",
               "Subject": "Prepare for release v0.43.0 (#142)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/pg-coordinator",
+      "releases": [
+        {
+          "tag": "v0.54.0",
+          "commits": [
+            {
+              "SHA": "a5c7765d",
+              "Subject": "Prepare for release v0.54.0 (#300)"
+            },
+            {
+              "SHA": "65cf4f01",
+              "Subject": "Postgres DC-DR: all coordinator changes in one branch (#299)"
             }
           ]
         }

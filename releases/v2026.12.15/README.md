@@ -277,6 +277,15 @@
 
 
 
+## [kubedb/pg-coordinator](https://github.com/kubedb/pg-coordinator)
+
+### [v0.54.0](https://github.com/kubedb/pg-coordinator/releases/tag/v0.54.0)
+
+- [a5c7765d](https://github.com/kubedb/pg-coordinator/commit/a5c7765d) Prepare for release v0.54.0 (#300)
+- [65cf4f01](https://github.com/kubedb/pg-coordinator/commit/65cf4f01) Postgres DC-DR: all coordinator changes in one branch (#299)
+
+
+
 ## [kubedb/postgres](https://github.com/kubedb/postgres)
 
 ### [v0.70.0](https://github.com/kubedb/postgres/releases/tag/v0.70.0)

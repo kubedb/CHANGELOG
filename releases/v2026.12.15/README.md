@@ -421,6 +421,15 @@
 
 
 
+## [kubedb/oracle](https://github.com/kubedb/oracle)
+
+### [v0.16.0](https://github.com/kubedb/oracle/releases/tag/v0.16.0)
+
+- [c5b02820](https://github.com/kubedb/oracle/commit/c5b02820) Prepare for release v0.16.0 (#94)
+- [8b55e1eb](https://github.com/kubedb/oracle/commit/8b55e1eb) Add branched mode for KubeDB Courier Branch (#67)
+
+
+
 ## [kubedb/oracle-backup-plugin](https://github.com/kubedb/oracle-backup-plugin)
 
 ### [v0.4.0](https://github.com/kubedb/oracle-backup-plugin/releases/tag/v0.4.0)

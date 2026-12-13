@@ -43,3 +43,10 @@
 
 
 
+## [kubedb/provider-aws](https://github.com/kubedb/provider-aws)
+
+### [v0.31.0](https://github.com/kubedb/provider-aws/releases/tag/v0.31.0)
+
+
+
+

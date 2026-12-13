@@ -50,6 +50,14 @@
 
 
 
+## [kubedb/percona-xtradb-coordinator](https://github.com/kubedb/percona-xtradb-coordinator)
+
+### [v0.43.0](https://github.com/kubedb/percona-xtradb-coordinator/releases/tag/v0.43.0)
+
+- [0310d5cd](https://github.com/kubedb/percona-xtradb-coordinator/commit/0310d5cd) Prepare for release v0.43.0 (#142)
+
+
+
 ## [kubedb/postgres](https://github.com/kubedb/postgres)
 
 ### [v0.70.0](https://github.com/kubedb/postgres/releases/tag/v0.70.0)

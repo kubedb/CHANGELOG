@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:09:03.333362902Z",
+  "release_date": "2026-12-13T18:09:13.108141971Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -124,6 +124,20 @@
             {
               "SHA": "e49b14b9",
               "Subject": "Add the Elasticsearch/OpenSearch and RabbitMQ DC-DR clients (#276)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/percona-xtradb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.43.0",
+          "commits": [
+            {
+              "SHA": "0310d5cd",
+              "Subject": "Prepare for release v0.43.0 (#142)"
             }
           ]
         }

@@ -461,6 +461,17 @@
 
 
 
+## [kubedb/postgres-restic-plugin](https://github.com/kubedb/postgres-restic-plugin)
+
+### [v0.33.0](https://github.com/kubedb/postgres-restic-plugin/releases/tag/v0.33.0)
+
+- [69f7c816](https://github.com/kubedb/postgres-restic-plugin/commit/69f7c816) Prepare for release v0.33.0 (#140)
+- [17b700c0](https://github.com/kubedb/postgres-restic-plugin/commit/17b700c0) Use Go 1.27, k8s 1.37 & debian:13 (#139)
+- [3dcf47cf](https://github.com/kubedb/postgres-restic-plugin/commit/3dcf47cf) Postgres DC-DR: logical and physical backup changes in one branch (#137)
+- [982b0f9e](https://github.com/kubedb/postgres-restic-plugin/commit/982b0f9e) Add Postgres 19 (#138)
+
+
+
 ## [kubedb/provider-aws](https://github.com/kubedb/provider-aws)
 
 ### [v0.31.0](https://github.com/kubedb/provider-aws/releases/tag/v0.31.0)

@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T19:16:25.675825699Z",
+  "release_date": "2026-12-13T19:18:00.5410177Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -922,6 +922,32 @@
             {
               "SHA": "316e1c8c",
               "Subject": "Add Postgres 19 (#130)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "69f7c816",
+              "Subject": "Prepare for release v0.33.0 (#140)"
+            },
+            {
+              "SHA": "17b700c0",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#139)"
+            },
+            {
+              "SHA": "3dcf47cf",
+              "Subject": "Postgres DC-DR: logical and physical backup changes in one branch (#137)"
+            },
+            {
+              "SHA": "982b0f9e",
+              "Subject": "Add Postgres 19 (#138)"
             }
           ]
         }

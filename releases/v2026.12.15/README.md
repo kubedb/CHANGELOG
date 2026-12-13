@@ -217,6 +217,14 @@
 
 
 
+## [kubedb/mongodb-csi-snapshotter-plugin](https://github.com/kubedb/mongodb-csi-snapshotter-plugin)
+
+### [v0.31.0](https://github.com/kubedb/mongodb-csi-snapshotter-plugin/releases/tag/v0.31.0)
+
+- [424665a9](https://github.com/kubedb/mongodb-csi-snapshotter-plugin/commit/424665a9) Prepare for release v0.31.0 (#96)
+
+
+
 ## [kubedb/mongodb-restic-plugin](https://github.com/kubedb/mongodb-restic-plugin)
 
 ### [v0.33.0](https://github.com/kubedb/mongodb-restic-plugin/releases/tag/v0.33.0)

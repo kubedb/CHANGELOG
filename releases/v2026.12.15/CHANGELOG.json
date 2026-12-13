@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:20:32.096023408Z",
+  "release_date": "2026-12-13T18:20:40.020044969Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -450,6 +450,20 @@
             {
               "SHA": "6831b06a",
               "Subject": "Prepare for release v0.10.0 (#62)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mongodb-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "424665a9",
+              "Subject": "Prepare for release v0.31.0 (#96)"
             }
           ]
         }

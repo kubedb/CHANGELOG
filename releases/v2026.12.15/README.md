@@ -1,0 +1,28 @@
+# KubeDB v2026.12.15 (2026-12-13)
+
+
+## [kubedb/apimachinery](https://github.com/kubedb/apimachinery)
+
+### [v0.70.0](https://github.com/kubedb/apimachinery/releases/tag/v0.70.0)
+
+- [4b4538f2](https://github.com/kubedb/apimachinery/commit/4b4538f2d) Update for release KubeStash@v2026.12.15 (#1977)
+- [47690af9](https://github.com/kubedb/apimachinery/commit/47690af91) Update go deps
+- [b554e610](https://github.com/kubedb/apimachinery/commit/b554e6105) Update monitoring agent api
+- [c7d04502](https://github.com/kubedb/apimachinery/commit/c7d04502e) Add Redis DC-DR (#1972)
+- [242fa8ad](https://github.com/kubedb/apimachinery/commit/242fa8add) make gen fmt lint
+- [5b47c8fb](https://github.com/kubedb/apimachinery/commit/5b47c8fba) Fix Oracle DataGuard replicas validation message (#1976)
+- [6052872d](https://github.com/kubedb/apimachinery/commit/6052872d4) Validate MaxScale replicas in MariaDB replication webhook (#1975)
+- [5fc450b4](https://github.com/kubedb/apimachinery/commit/5fc450b42) Derive log retention period from RetentionPolicy (#1974)
+- [4dd83426](https://github.com/kubedb/apimachinery/commit/4dd834267) Add redis PITR (#1955)
+- [454cb6f3](https://github.com/kubedb/apimachinery/commit/454cb6f35) Add maxscale service template alias for MariaDB (#1965)
+- [7cae4b1f](https://github.com/kubedb/apimachinery/commit/7cae4b1ff) DC-DR shared integration branch (do not merge) (#1950)
+- [67cfcc04](https://github.com/kubedb/apimachinery/commit/67cfcc04b) Add innoDBCluster MySQL update constraints (#1973)
+- [474385db](https://github.com/kubedb/apimachinery/commit/474385dbf) qdrant init spec changed to restore (#1959)
+- [fe694e37](https://github.com/kubedb/apimachinery/commit/fe694e372) Reject Milvus init containers without an image and internal meta storage without Etcd (#1971)
+- [5007bb86](https://github.com/kubedb/apimachinery/commit/5007bb86d) Postgres DC-DR: all coordinator API changes in one branch (#1964)
+- [3bef9db0](https://github.com/kubedb/apimachinery/commit/3bef9db04) Reject Postgres version upgrades that drop bundled extensions (#1970)
+- [5404af32](https://github.com/kubedb/apimachinery/commit/5404af325) Add DocumentDB archiver CRD helper (#1960)
+- [27e4b4a8](https://github.com/kubedb/apimachinery/commit/27e4b4a8e) Allow Kafka external access on 3.x, let primary and broker templates be set independently (#1962)
+
+
+

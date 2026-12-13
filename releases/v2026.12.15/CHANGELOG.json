@@ -1,0 +1,92 @@
+{
+  "product_line": "KubeDB",
+  "release": "v2026.12.15",
+  "release_date": "2026-12-13T16:58:49.616800456Z",
+  "release_project_url": "https://github.com/kubedb/CHANGELOG",
+  "docs_url": "https://kubedb.com/docs/v2026.12.15",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubedb/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "4b4538f2d",
+              "Subject": "Update for release KubeStash@v2026.12.15 (#1977)"
+            },
+            {
+              "SHA": "47690af91",
+              "Subject": "Update go deps"
+            },
+            {
+              "SHA": "b554e6105",
+              "Subject": "Update monitoring agent api"
+            },
+            {
+              "SHA": "c7d04502e",
+              "Subject": "Add Redis DC-DR (#1972)"
+            },
+            {
+              "SHA": "242fa8add",
+              "Subject": "make gen fmt lint"
+            },
+            {
+              "SHA": "5b47c8fba",
+              "Subject": "Fix Oracle DataGuard replicas validation message (#1976)"
+            },
+            {
+              "SHA": "6052872d4",
+              "Subject": "Validate MaxScale replicas in MariaDB replication webhook (#1975)"
+            },
+            {
+              "SHA": "5fc450b42",
+              "Subject": "Derive log retention period from RetentionPolicy (#1974)"
+            },
+            {
+              "SHA": "4dd834267",
+              "Subject": "Add redis PITR (#1955)"
+            },
+            {
+              "SHA": "454cb6f35",
+              "Subject": "Add maxscale service template alias for MariaDB (#1965)"
+            },
+            {
+              "SHA": "7cae4b1ff",
+              "Subject": "DC-DR shared integration branch (do not merge) (#1950)"
+            },
+            {
+              "SHA": "67cfcc04b",
+              "Subject": "Add innoDBCluster MySQL update constraints (#1973)"
+            },
+            {
+              "SHA": "474385dbf",
+              "Subject": "qdrant init spec changed to restore (#1959)"
+            },
+            {
+              "SHA": "fe694e372",
+              "Subject": "Reject Milvus init containers without an image and internal meta storage without Etcd (#1971)"
+            },
+            {
+              "SHA": "5007bb86d",
+              "Subject": "Postgres DC-DR: all coordinator API changes in one branch (#1964)"
+            },
+            {
+              "SHA": "3bef9db04",
+              "Subject": "Reject Postgres version upgrades that drop bundled extensions (#1970)"
+            },
+            {
+              "SHA": "5404af325",
+              "Subject": "Add DocumentDB archiver CRD helper (#1960)"
+            },
+            {
+              "SHA": "27e4b4a8e",
+              "Subject": "Allow Kafka external access on 3.x, let primary and broker templates be set independently (#1962)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

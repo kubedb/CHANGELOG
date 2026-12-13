@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-13T18:11:25.635024287Z",
+  "release_date": "2026-12-13T18:11:36.424060722Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -172,6 +172,20 @@
             {
               "SHA": "dfc71a4a",
               "Subject": "Prepare for release v0.30.0 (#111)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/migrator",
+      "releases": [
+        {
+          "tag": "v0.10.0",
+          "commits": [
+            {
+              "SHA": "6831b06a",
+              "Subject": "Prepare for release v0.10.0 (#62)"
             }
           ]
         }

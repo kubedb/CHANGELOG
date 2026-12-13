@@ -71,6 +71,14 @@
 
 
 
+## [kubedb/migrator](https://github.com/kubedb/migrator)
+
+### [v0.10.0](https://github.com/kubedb/migrator/releases/tag/v0.10.0)
+
+- [6831b06a](https://github.com/kubedb/migrator/commit/6831b06a) Prepare for release v0.10.0 (#62)
+
+
+
 ## [kubedb/mssqlserver-archiver](https://github.com/kubedb/mssqlserver-archiver)
 
 ### [v0.24.0](https://github.com/kubedb/mssqlserver-archiver/releases/tag/v0.24.0)

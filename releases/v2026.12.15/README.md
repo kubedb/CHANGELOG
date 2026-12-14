@@ -34,6 +34,14 @@
 
 
 
+## [kubedb/autoscaler](https://github.com/kubedb/autoscaler)
+
+### [v0.55.0](https://github.com/kubedb/autoscaler/releases/tag/v0.55.0)
+
+- [df9d2b9a](https://github.com/kubedb/autoscaler/commit/df9d2b9a9) Prepare for release v0.55.0 (#324)
+
+
+
 ## [kubedb/cassandra](https://github.com/kubedb/cassandra)
 
 ### [v0.23.0](https://github.com/kubedb/cassandra/releases/tag/v0.23.0)

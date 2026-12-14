@@ -15,7 +15,7 @@ jobs:
         contains(fromJSON('["OWNER", "MEMBER"]'), github.event.comment.author_association) ||
         github.event.comment.user.login == '1gtm-app[bot]'
       )
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
@@ -106,9 +106,6 @@ jobs:
             exit 1
           fi
 
-      - name: Disk usage (before release)
-        run: df -h
-
       - name: Release
         env:
           GITHUB_USER: 1gtm
@@ -141,7 +138,3 @@ jobs:
           git add --all
           git commit -a -s -m "Update release table" || true
           git push origin HEAD || true
-
-      - name: Disk usage (after release)
-        if: always()
-        run: df -h; du -xsh /tmp/workspace 2>/dev/null || true

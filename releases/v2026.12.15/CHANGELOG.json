@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-14T04:29:56.691016847Z",
+  "release_date": "2026-12-14T04:32:08.172863336Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -980,6 +980,24 @@
             {
               "SHA": "f2af4dc9",
               "Subject": "Prepare for release v0.11.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/ops-manager",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "2496c16b9",
+              "Subject": "Prepare for release v0.57.0 (#915)"
+            },
+            {
+              "SHA": "df8a7a230",
+              "Subject": "Use the innoDBCluster MySQL update constraints in recommendations (#914)"
             }
           ]
         }

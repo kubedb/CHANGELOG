@@ -498,6 +498,15 @@
 
 
 
+## [kubedb/ops-manager](https://github.com/kubedb/ops-manager)
+
+### [v0.57.0](https://github.com/kubedb/ops-manager/releases/tag/v0.57.0)
+
+- [2496c16b](https://github.com/kubedb/ops-manager/commit/2496c16b9) Prepare for release v0.57.0 (#915)
+- [df8a7a23](https://github.com/kubedb/ops-manager/commit/df8a7a230) Use the innoDBCluster MySQL update constraints in recommendations (#914)
+
+
+
 ## [kubedb/oracle](https://github.com/kubedb/oracle)
 
 ### [v0.16.0](https://github.com/kubedb/oracle/releases/tag/v0.16.0)

@@ -748,6 +748,14 @@
 
 
 
+## [kubedb/ui-server](https://github.com/kubedb/ui-server)
+
+### [v0.46.0](https://github.com/kubedb/ui-server/releases/tag/v0.46.0)
+
+- [572012f9](https://github.com/kubedb/ui-server/commit/572012f90) Prepare for release v0.46.0 (#234)
+
+
+
 ## [kubedb/weaviate](https://github.com/kubedb/weaviate)
 
 ### [v0.11.0](https://github.com/kubedb/weaviate/releases/tag/v0.11.0)

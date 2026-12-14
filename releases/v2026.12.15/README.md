@@ -699,6 +699,14 @@
 
 
 
+## [kubedb/schema-manager](https://github.com/kubedb/schema-manager)
+
+### [v0.46.0](https://github.com/kubedb/schema-manager/releases/tag/v0.46.0)
+
+- [f75b5fcc](https://github.com/kubedb/schema-manager/commit/f75b5fcc) Prepare for release v0.46.0 (#182)
+
+
+
 ## [kubedb/singlestore](https://github.com/kubedb/singlestore)
 
 ### [v0.25.0](https://github.com/kubedb/singlestore/releases/tag/v0.25.0)

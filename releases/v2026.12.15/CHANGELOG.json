@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-14T04:32:08.172863336Z",
+  "release_date": "2026-12-14T15:02:58.804998147Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -504,6 +504,128 @@
             {
               "SHA": "4a7fd049",
               "Subject": "Prepare for release v0.17.0 (#82)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "c71cba6be",
+              "Subject": "Prepare for release v2026.12.15 (#2519)"
+            },
+            {
+              "SHA": "9c2d0be8f",
+              "Subject": "Skip chart-packer/image-packer download if already on PATH; drop debug output (#2517)"
+            },
+            {
+              "SHA": "8aa5a0013",
+              "Subject": "Add temporary diagnostics to install-chart-packer (#2516)"
+            },
+            {
+              "SHA": "de4c8479a",
+              "Subject": "Revert Redis PITR Broken Changes (#2515)"
+            },
+            {
+              "SHA": "4ec894899",
+              "Subject": "Update redis-init to 0.13.0"
+            },
+            {
+              "SHA": "779f2e356",
+              "Subject": "MySQL, MariaDB Init Docker Tag Update (#2513)"
+            },
+            {
+              "SHA": "552264a19",
+              "Subject": "remove redis courier (#2512)"
+            },
+            {
+              "SHA": "5153ab635",
+              "Subject": "Regenerate catalog after merging pending PRs (#2510)"
+            },
+            {
+              "SHA": "ab6a5273a",
+              "Subject": "Add coordinator image to ClickHouse 26.8.57 and RabbitMQ 4.2.9, 4.3.8, 4.4.1"
+            },
+            {
+              "SHA": "b888ded7a",
+              "Subject": "Add ClickHouse 26.8.57 and RabbitMq 4.2.9, 4.3.8, 4..4.1 catalog version (#2508)"
+            },
+            {
+              "SHA": "adbee012d",
+              "Subject": "Add DocumentDB pg17-1.2.0 and Milvus 3.0.7 catalog versions (#2507)"
+            },
+            {
+              "SHA": "5d5950eaf",
+              "Subject": "Stop ignoring documentdb-csi-snapshotter-plugin image in chart checks (#2501)"
+            },
+            {
+              "SHA": "b0bba2867",
+              "Subject": "Add Redis migration to the courier chart, RBAC and version catalog (#2496)"
+            },
+            {
+              "SHA": "535ac769d",
+              "Subject": "Add MongoDB 9.0.8, 8.3.17, 8.0.38, 7.0.48 (official + Percona) (#2494)"
+            },
+            {
+              "SHA": "868fc2672",
+              "Subject": "add redis pitr (#2483)"
+            },
+            {
+              "SHA": "308dd612b",
+              "Subject": "Expose Milvus logical restore filters and timeouts in KubeStash (#2479)"
+            },
+            {
+              "SHA": "2b40e11d7",
+              "Subject": "Update cve report (#2472)"
+            },
+            {
+              "SHA": "d47067170",
+              "Subject": "Add DC-DR coordinator image to current Elasticsearch and RabbitMQ versions (#2509)"
+            },
+            {
+              "SHA": "c99f09240",
+              "Subject": "Postgres DC-DR: restore task on current master (#2492)"
+            },
+            {
+              "SHA": "deb9ca0c6",
+              "Subject": "Add elasticsearch 8.19.26, opensearch 3.10.1 and druid 39.0.0 catalog versions (#2504)"
+            },
+            {
+              "SHA": "6b7695309",
+              "Subject": "Add PerconaXtraDB 9.7.2 catalog version (#2505)"
+            },
+            {
+              "SHA": "427291e98",
+              "Subject": "Add SingleStore 9.0.49 catalog version (#2503)"
+            },
+            {
+              "SHA": "f5e41d7f3",
+              "Subject": "Add MariaDB 13.1.2 catalog version (#2506)"
+            },
+            {
+              "SHA": "9752eb180",
+              "Subject": "Update MySQL Version Upgrade Constraints (#2502)"
+            },
+            {
+              "SHA": "f639fed5c",
+              "Subject": "Add Qdrant 1.20.3 and Kafka 4.4.0 catalog versions (#2500)"
+            },
+            {
+              "SHA": "91e5387a1",
+              "Subject": "Update orcale initContainer tag (#2499)"
+            },
+            {
+              "SHA": "dc599d1dd",
+              "Subject": "add qdrant csi snapshotter plugin (#2484)"
+            },
+            {
+              "SHA": "29e7bb61d",
+              "Subject": "Add Postgres 19.0 catalog version (#2497)"
             }
           ]
         }

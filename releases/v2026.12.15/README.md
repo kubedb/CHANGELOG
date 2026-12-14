@@ -253,6 +253,41 @@
 
 
 
+## [kubedb/installer](https://github.com/kubedb/installer)
+
+### [v2026.12.15](https://github.com/kubedb/installer/releases/tag/v2026.12.15)
+
+- [c71cba6b](https://github.com/kubedb/installer/commit/c71cba6be) Prepare for release v2026.12.15 (#2519)
+- [9c2d0be8](https://github.com/kubedb/installer/commit/9c2d0be8f) Skip chart-packer/image-packer download if already on PATH; drop debug output (#2517)
+- [8aa5a001](https://github.com/kubedb/installer/commit/8aa5a0013) Add temporary diagnostics to install-chart-packer (#2516)
+- [de4c8479](https://github.com/kubedb/installer/commit/de4c8479a) Revert Redis PITR Broken Changes (#2515)
+- [4ec89489](https://github.com/kubedb/installer/commit/4ec894899) Update redis-init to 0.13.0
+- [779f2e35](https://github.com/kubedb/installer/commit/779f2e356) MySQL, MariaDB Init Docker Tag Update (#2513)
+- [552264a1](https://github.com/kubedb/installer/commit/552264a19) remove redis courier (#2512)
+- [5153ab63](https://github.com/kubedb/installer/commit/5153ab635) Regenerate catalog after merging pending PRs (#2510)
+- [ab6a5273](https://github.com/kubedb/installer/commit/ab6a5273a) Add coordinator image to ClickHouse 26.8.57 and RabbitMQ 4.2.9, 4.3.8, 4.4.1
+- [b888ded7](https://github.com/kubedb/installer/commit/b888ded7a) Add ClickHouse 26.8.57 and RabbitMq 4.2.9, 4.3.8, 4..4.1 catalog version (#2508)
+- [adbee012](https://github.com/kubedb/installer/commit/adbee012d) Add DocumentDB pg17-1.2.0 and Milvus 3.0.7 catalog versions (#2507)
+- [5d5950ea](https://github.com/kubedb/installer/commit/5d5950eaf) Stop ignoring documentdb-csi-snapshotter-plugin image in chart checks (#2501)
+- [b0bba286](https://github.com/kubedb/installer/commit/b0bba2867) Add Redis migration to the courier chart, RBAC and version catalog (#2496)
+- [535ac769](https://github.com/kubedb/installer/commit/535ac769d) Add MongoDB 9.0.8, 8.3.17, 8.0.38, 7.0.48 (official + Percona) (#2494)
+- [868fc267](https://github.com/kubedb/installer/commit/868fc2672) add redis pitr (#2483)
+- [308dd612](https://github.com/kubedb/installer/commit/308dd612b) Expose Milvus logical restore filters and timeouts in KubeStash (#2479)
+- [2b40e11d](https://github.com/kubedb/installer/commit/2b40e11d7) Update cve report (#2472)
+- [d4706717](https://github.com/kubedb/installer/commit/d47067170) Add DC-DR coordinator image to current Elasticsearch and RabbitMQ versions (#2509)
+- [c99f0924](https://github.com/kubedb/installer/commit/c99f09240) Postgres DC-DR: restore task on current master (#2492)
+- [deb9ca0c](https://github.com/kubedb/installer/commit/deb9ca0c6) Add elasticsearch 8.19.26, opensearch 3.10.1 and druid 39.0.0 catalog versions (#2504)
+- [6b769530](https://github.com/kubedb/installer/commit/6b7695309) Add PerconaXtraDB 9.7.2 catalog version (#2505)
+- [427291e9](https://github.com/kubedb/installer/commit/427291e98) Add SingleStore 9.0.49 catalog version (#2503)
+- [f5e41d7f](https://github.com/kubedb/installer/commit/f5e41d7f3) Add MariaDB 13.1.2 catalog version (#2506)
+- [9752eb18](https://github.com/kubedb/installer/commit/9752eb180) Update MySQL Version Upgrade Constraints (#2502)
+- [f639fed5](https://github.com/kubedb/installer/commit/f639fed5c) Add Qdrant 1.20.3 and Kafka 4.4.0 catalog versions (#2500)
+- [91e5387a](https://github.com/kubedb/installer/commit/91e5387a1) Update orcale initContainer tag (#2499)
+- [dc599d1d](https://github.com/kubedb/installer/commit/dc599d1dd) add qdrant csi snapshotter plugin (#2484)
+- [29e7bb61](https://github.com/kubedb/installer/commit/29e7bb61d) Add Postgres 19.0 catalog version (#2497)
+
+
+
 ## [kubedb/kibana](https://github.com/kubedb/kibana)
 
 ### [v0.46.0](https://github.com/kubedb/kibana/releases/tag/v0.46.0)

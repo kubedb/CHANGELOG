@@ -139,6 +139,20 @@
 
 
 
+## [kubedb/docs](https://github.com/kubedb/docs)
+
+### [v2026.12.15](https://github.com/kubedb/docs/releases/tag/v2026.12.15)
+
+- [1c6bde95](https://github.com/kubedb/docs/commit/1c6bde95) Prepare for release v2026.12.15 (#1105)
+- [3fed983e](https://github.com/kubedb/docs/commit/3fed983e) Milvus adopt guide: step-by-step walkthrough for kubectl dba adopt (#1086)
+- [206ca40a](https://github.com/kubedb/docs/commit/206ca40a) Postgres DC-DR: guides on current master (#1097)
+- [84d3c30c](https://github.com/kubedb/docs/commit/84d3c30c) Document primary service template target for MariaDB replication (#1096)
+- [a378bd08](https://github.com/kubedb/docs/commit/a378bd08) Add Qdrant Volume Snapshot Docs (#1091)
+- [a2dbcaf1](https://github.com/kubedb/docs/commit/a2dbcaf1) added precheck feature in mssql server migration doc (#1099)
+- [f7bc369b](https://github.com/kubedb/docs/commit/f7bc369b) Update Neo4j docs to available KubeDB Neo4jVersions (#1083)
+
+
+
 ## [kubedb/documentdb](https://github.com/kubedb/documentdb)
 
 ### [v0.7.0](https://github.com/kubedb/documentdb/releases/tag/v0.7.0)

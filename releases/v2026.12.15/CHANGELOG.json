@@ -1,7 +1,7 @@
 {
   "product_line": "KubeDB",
   "release": "v2026.12.15",
-  "release_date": "2026-12-14T15:02:58.804998147Z",
+  "release_date": "2026-12-14T16:18:01.281970296Z",
   "release_project_url": "https://github.com/kubedb/CHANGELOG",
   "docs_url": "https://kubedb.com/docs/v2026.12.15",
   "kubernetes_version": "1.28+",
@@ -300,6 +300,44 @@
             {
               "SHA": "e5c8b65",
               "Subject": "Prepare for release v0.11.0 (#26)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/docs",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "1c6bde95",
+              "Subject": "Prepare for release v2026.12.15 (#1105)"
+            },
+            {
+              "SHA": "3fed983e",
+              "Subject": "Milvus adopt guide: step-by-step walkthrough for kubectl dba adopt (#1086)"
+            },
+            {
+              "SHA": "206ca40a",
+              "Subject": "Postgres DC-DR: guides on current master (#1097)"
+            },
+            {
+              "SHA": "84d3c30c",
+              "Subject": "Document primary service template target for MariaDB replication (#1096)"
+            },
+            {
+              "SHA": "a378bd08",
+              "Subject": "Add Qdrant Volume Snapshot Docs (#1091)"
+            },
+            {
+              "SHA": "a2dbcaf1",
+              "Subject": "added precheck feature in mssql server migration doc (#1099)"
+            },
+            {
+              "SHA": "f7bc369b",
+              "Subject": "Update Neo4j docs to available KubeDB Neo4jVersions (#1083)"
             }
           ]
         }

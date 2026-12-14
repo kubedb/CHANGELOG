@@ -612,6 +612,14 @@
 
 
 
+## [kubedb/provisioner](https://github.com/kubedb/provisioner)
+
+### [v0.70.0](https://github.com/kubedb/provisioner/releases/tag/v0.70.0)
+
+- [0b92c243](https://github.com/kubedb/provisioner/commit/0b92c2435) Prepare for release v0.70.0 (#250)
+
+
+
 ## [kubedb/proxysql](https://github.com/kubedb/proxysql)
 
 ### [v0.57.0](https://github.com/kubedb/proxysql/releases/tag/v0.57.0)

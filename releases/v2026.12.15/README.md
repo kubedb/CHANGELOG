@@ -351,6 +351,14 @@
 
 
 
+## [kubedb/milvus-backup-plugin](https://github.com/kubedb/milvus-backup-plugin)
+
+### [v0.3.0](https://github.com/kubedb/milvus-backup-plugin/releases/tag/v0.3.0)
+
+- [3c62c70](https://github.com/kubedb/milvus-backup-plugin/commit/3c62c70) Prepare for release v0.3.0 (#10)
+
+
+
 ## [kubedb/milvus-csi-snapshotter-plugin](https://github.com/kubedb/milvus-csi-snapshotter-plugin)
 
 ### [v0.4.0](https://github.com/kubedb/milvus-csi-snapshotter-plugin/releases/tag/v0.4.0)

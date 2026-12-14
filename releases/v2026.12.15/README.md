@@ -756,6 +756,14 @@
 
 
 
+## [kubedb/webhook-server](https://github.com/kubedb/webhook-server)
+
+### [v0.46.0](https://github.com/kubedb/webhook-server/releases/tag/v0.46.0)
+
+- [c2bfb614](https://github.com/kubedb/webhook-server/commit/c2bfb614d) Prepare for release v0.46.0 (#251)
+
+
+
 ## [kubedb/xtrabackup-restic-plugin](https://github.com/kubedb/xtrabackup-restic-plugin)
 
 ### [v0.18.0](https://github.com/kubedb/xtrabackup-restic-plugin/releases/tag/v0.18.0)

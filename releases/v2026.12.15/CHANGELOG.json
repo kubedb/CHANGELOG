@@ -1,0 +1,1740 @@
+{
+  "product_line": "KubeDB",
+  "release": "v2026.12.15",
+  "release_date": "2026-12-14T16:18:01.281970296Z",
+  "release_project_url": "https://github.com/kubedb/CHANGELOG",
+  "docs_url": "https://kubedb.com/docs/v2026.12.15",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/kubedb/aerospike",
+      "releases": [
+        {
+          "tag": "v0.6.0",
+          "commits": [
+            {
+              "SHA": "0fa207d0",
+              "Subject": "Prepare for release v0.6.0 (#21)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "4b4538f2d",
+              "Subject": "Update for release KubeStash@v2026.12.15 (#1977)"
+            },
+            {
+              "SHA": "47690af91",
+              "Subject": "Update go deps"
+            },
+            {
+              "SHA": "b554e6105",
+              "Subject": "Update monitoring agent api"
+            },
+            {
+              "SHA": "c7d04502e",
+              "Subject": "Add Redis DC-DR (#1972)"
+            },
+            {
+              "SHA": "242fa8add",
+              "Subject": "make gen fmt lint"
+            },
+            {
+              "SHA": "5b47c8fba",
+              "Subject": "Fix Oracle DataGuard replicas validation message (#1976)"
+            },
+            {
+              "SHA": "6052872d4",
+              "Subject": "Validate MaxScale replicas in MariaDB replication webhook (#1975)"
+            },
+            {
+              "SHA": "5fc450b42",
+              "Subject": "Derive log retention period from RetentionPolicy (#1974)"
+            },
+            {
+              "SHA": "4dd834267",
+              "Subject": "Add redis PITR (#1955)"
+            },
+            {
+              "SHA": "454cb6f35",
+              "Subject": "Add maxscale service template alias for MariaDB (#1965)"
+            },
+            {
+              "SHA": "7cae4b1ff",
+              "Subject": "DC-DR shared integration branch (do not merge) (#1950)"
+            },
+            {
+              "SHA": "67cfcc04b",
+              "Subject": "Add innoDBCluster MySQL update constraints (#1973)"
+            },
+            {
+              "SHA": "474385dbf",
+              "Subject": "qdrant init spec changed to restore (#1959)"
+            },
+            {
+              "SHA": "fe694e372",
+              "Subject": "Reject Milvus init containers without an image and internal meta storage without Etcd (#1971)"
+            },
+            {
+              "SHA": "5007bb86d",
+              "Subject": "Postgres DC-DR: all coordinator API changes in one branch (#1964)"
+            },
+            {
+              "SHA": "3bef9db04",
+              "Subject": "Reject Postgres version upgrades that drop bundled extensions (#1970)"
+            },
+            {
+              "SHA": "5404af325",
+              "Subject": "Add DocumentDB archiver CRD helper (#1960)"
+            },
+            {
+              "SHA": "27e4b4a8e",
+              "Subject": "Allow Kafka external access on 3.x, let primary and broker templates be set independently (#1962)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/autoscaler",
+      "releases": [
+        {
+          "tag": "v0.55.0",
+          "commits": [
+            {
+              "SHA": "df9d2b9a9",
+              "Subject": "Prepare for release v0.55.0 (#324)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/cassandra",
+      "releases": [
+        {
+          "tag": "v0.23.0",
+          "commits": [
+            {
+              "SHA": "900ebe38",
+              "Subject": "Prepare for release v0.23.0 (#113)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/cassandra-medusa-plugin",
+      "releases": [
+        {
+          "tag": "v0.17.0",
+          "commits": [
+            {
+              "SHA": "1dd2a500",
+              "Subject": "Prepare for release v0.17.0 (#51)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/cli",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "048ea24ae",
+              "Subject": "Prepare for release v0.70.0 (#850)"
+            },
+            {
+              "SHA": "53bf7a872",
+              "Subject": "Add kubectl dba adopt milvus: adopt a running Milvus in place (#847)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/clickhouse",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "28973b17",
+              "Subject": "Prepare for release v0.25.0 (#149)"
+            },
+            {
+              "SHA": "8d2f9b22",
+              "Subject": "Fix DB NotReady issue when DisableSecurity is True (#148)"
+            },
+            {
+              "SHA": "1528aa9e",
+              "Subject": "Pin the shared DC-DR apimachinery (dc-dr-shared d43b8711) (#147)"
+            },
+            {
+              "SHA": "d0063166",
+              "Subject": "Add branched mode for KubeDB Courier Branch (#121)"
+            },
+            {
+              "SHA": "053d452a",
+              "Subject": "Look up PITR snapshots in the repository namespace (#146)"
+            },
+            {
+              "SHA": "6c6d1c82",
+              "Subject": "Set snapshot namespace in PITR RestoreSession data source (#145)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/clickhouse-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.7.0",
+          "commits": [
+            {
+              "SHA": "e39d4f14",
+              "Subject": "Prepare for release v0.7.0 (#40)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/clickhouse-coordinator",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/courier",
+      "releases": [
+        {
+          "tag": "v0.10.0",
+          "commits": [
+            {
+              "SHA": "ed0dcbe",
+              "Subject": "Prepare for release v0.10.0 (#69)"
+            },
+            {
+              "SHA": "18eb0eb",
+              "Subject": "courier: add ClickHouse Branch engine (distributed) (#40)"
+            },
+            {
+              "SHA": "6cd6c4f",
+              "Subject": "courier: add Oracle Branch engine (#36)"
+            },
+            {
+              "SHA": "c8906e8",
+              "Subject": "executor: never retry the MSSQL precheck Job (#68)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/crd-manager",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "3296a50b",
+              "Subject": "Prepare for release v0.25.0 (#164)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/db-client-go",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "d1b1f158",
+              "Subject": "Prepare for release v0.25.0 (#279)"
+            },
+            {
+              "SHA": "e49b14b9",
+              "Subject": "Add the Elasticsearch/OpenSearch and RabbitMQ DC-DR clients (#276)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/db2",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "7dbd376b",
+              "Subject": "Prepare for release v0.11.0 (#49)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/db2-coordinator",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "e5c8b65",
+              "Subject": "Prepare for release v0.11.0 (#26)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/docs",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "1c6bde95",
+              "Subject": "Prepare for release v2026.12.15 (#1105)"
+            },
+            {
+              "SHA": "3fed983e",
+              "Subject": "Milvus adopt guide: step-by-step walkthrough for kubectl dba adopt (#1086)"
+            },
+            {
+              "SHA": "206ca40a",
+              "Subject": "Postgres DC-DR: guides on current master (#1097)"
+            },
+            {
+              "SHA": "84d3c30c",
+              "Subject": "Document primary service template target for MariaDB replication (#1096)"
+            },
+            {
+              "SHA": "a378bd08",
+              "Subject": "Add Qdrant Volume Snapshot Docs (#1091)"
+            },
+            {
+              "SHA": "a2dbcaf1",
+              "Subject": "added precheck feature in mssql server migration doc (#1099)"
+            },
+            {
+              "SHA": "f7bc369b",
+              "Subject": "Update Neo4j docs to available KubeDB Neo4jVersions (#1083)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/documentdb",
+      "releases": [
+        {
+          "tag": "v0.7.0",
+          "commits": [
+            {
+              "SHA": "7ec1e3c5",
+              "Subject": "Prepare for release v0.7.0 (#58)"
+            },
+            {
+              "SHA": "d4783ac2",
+              "Subject": "Drop RestoreSession watch so KubeStash stays optional (#57)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/documentdb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.6.0",
+          "commits": [
+            {
+              "SHA": "a73012f",
+              "Subject": "Prepare for release v0.6.0 (#18)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/documentdb-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "49f6654",
+              "Subject": "Prepare for release v0.4.0 (#4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/druid",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "541aeed2",
+              "Subject": "Prepare for release v0.25.0 (#162)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/elasticsearch",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "a76952581",
+              "Subject": "Prepare for release v0.70.0 (#846)"
+            },
+            {
+              "SHA": "ce70cb730",
+              "Subject": "Add Elasticsearch cross data center disaster recovery (DC-DR) substrate (#823)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/elasticsearch-coordinator",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": [
+            {
+              "SHA": "0c525c43",
+              "Subject": "Prepare for release v0.2.0 (#3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/elasticsearch-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "89303050",
+              "Subject": "Prepare for release v0.33.0 (#114)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/etcd",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "e3c8a265",
+              "Subject": "Prepare for release v0.4.0 (#14)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/etcd-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "122a491",
+              "Subject": "Prepare for release v0.4.0 (#6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/gitops",
+      "releases": [
+        {
+          "tag": "v0.18.0",
+          "commits": [
+            {
+              "SHA": "9a1b7874",
+              "Subject": "Prepare for release v0.18.0 (#103)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/hanadb",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "59ad1907",
+              "Subject": "Prepare for release v0.11.0 (#70)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/hanadb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.10.0",
+          "commits": [
+            {
+              "SHA": "d5f24a77",
+              "Subject": "Prepare for release v0.10.0 (#28)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/hazelcast",
+      "releases": [
+        {
+          "tag": "v0.16.0",
+          "commits": [
+            {
+              "SHA": "09d47a95",
+              "Subject": "Prepare for release v0.16.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/ignite",
+      "releases": [
+        {
+          "tag": "v0.17.0",
+          "commits": [
+            {
+              "SHA": "4a7fd049",
+              "Subject": "Prepare for release v0.17.0 (#82)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.15",
+          "commits": [
+            {
+              "SHA": "c71cba6be",
+              "Subject": "Prepare for release v2026.12.15 (#2519)"
+            },
+            {
+              "SHA": "9c2d0be8f",
+              "Subject": "Skip chart-packer/image-packer download if already on PATH; drop debug output (#2517)"
+            },
+            {
+              "SHA": "8aa5a0013",
+              "Subject": "Add temporary diagnostics to install-chart-packer (#2516)"
+            },
+            {
+              "SHA": "de4c8479a",
+              "Subject": "Revert Redis PITR Broken Changes (#2515)"
+            },
+            {
+              "SHA": "4ec894899",
+              "Subject": "Update redis-init to 0.13.0"
+            },
+            {
+              "SHA": "779f2e356",
+              "Subject": "MySQL, MariaDB Init Docker Tag Update (#2513)"
+            },
+            {
+              "SHA": "552264a19",
+              "Subject": "remove redis courier (#2512)"
+            },
+            {
+              "SHA": "5153ab635",
+              "Subject": "Regenerate catalog after merging pending PRs (#2510)"
+            },
+            {
+              "SHA": "ab6a5273a",
+              "Subject": "Add coordinator image to ClickHouse 26.8.57 and RabbitMQ 4.2.9, 4.3.8, 4.4.1"
+            },
+            {
+              "SHA": "b888ded7a",
+              "Subject": "Add ClickHouse 26.8.57 and RabbitMq 4.2.9, 4.3.8, 4..4.1 catalog version (#2508)"
+            },
+            {
+              "SHA": "adbee012d",
+              "Subject": "Add DocumentDB pg17-1.2.0 and Milvus 3.0.7 catalog versions (#2507)"
+            },
+            {
+              "SHA": "5d5950eaf",
+              "Subject": "Stop ignoring documentdb-csi-snapshotter-plugin image in chart checks (#2501)"
+            },
+            {
+              "SHA": "b0bba2867",
+              "Subject": "Add Redis migration to the courier chart, RBAC and version catalog (#2496)"
+            },
+            {
+              "SHA": "535ac769d",
+              "Subject": "Add MongoDB 9.0.8, 8.3.17, 8.0.38, 7.0.48 (official + Percona) (#2494)"
+            },
+            {
+              "SHA": "868fc2672",
+              "Subject": "add redis pitr (#2483)"
+            },
+            {
+              "SHA": "308dd612b",
+              "Subject": "Expose Milvus logical restore filters and timeouts in KubeStash (#2479)"
+            },
+            {
+              "SHA": "2b40e11d7",
+              "Subject": "Update cve report (#2472)"
+            },
+            {
+              "SHA": "d47067170",
+              "Subject": "Add DC-DR coordinator image to current Elasticsearch and RabbitMQ versions (#2509)"
+            },
+            {
+              "SHA": "c99f09240",
+              "Subject": "Postgres DC-DR: restore task on current master (#2492)"
+            },
+            {
+              "SHA": "deb9ca0c6",
+              "Subject": "Add elasticsearch 8.19.26, opensearch 3.10.1 and druid 39.0.0 catalog versions (#2504)"
+            },
+            {
+              "SHA": "6b7695309",
+              "Subject": "Add PerconaXtraDB 9.7.2 catalog version (#2505)"
+            },
+            {
+              "SHA": "427291e98",
+              "Subject": "Add SingleStore 9.0.49 catalog version (#2503)"
+            },
+            {
+              "SHA": "f5e41d7f3",
+              "Subject": "Add MariaDB 13.1.2 catalog version (#2506)"
+            },
+            {
+              "SHA": "9752eb180",
+              "Subject": "Update MySQL Version Upgrade Constraints (#2502)"
+            },
+            {
+              "SHA": "f639fed5c",
+              "Subject": "Add Qdrant 1.20.3 and Kafka 4.4.0 catalog versions (#2500)"
+            },
+            {
+              "SHA": "91e5387a1",
+              "Subject": "Update orcale initContainer tag (#2499)"
+            },
+            {
+              "SHA": "dc599d1dd",
+              "Subject": "add qdrant csi snapshotter plugin (#2484)"
+            },
+            {
+              "SHA": "29e7bb61d",
+              "Subject": "Add Postgres 19.0 catalog version (#2497)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/kibana",
+      "releases": [
+        {
+          "tag": "v0.46.0",
+          "commits": [
+            {
+              "SHA": "c6c3fc99",
+              "Subject": "Prepare for release v0.46.0 (#195)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/kubedb-manifest-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "beb8b13e",
+              "Subject": "Prepare for release v0.33.0 (#153)"
+            },
+            {
+              "SHA": "4f963483",
+              "Subject": "Skip the config Secret in Postgres manifest backup when configuration is inline-only (#151)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/kubedb-verifier",
+      "releases": [
+        {
+          "tag": "v0.21.0",
+          "commits": [
+            {
+              "SHA": "99f36cd0",
+              "Subject": "Prepare for release v0.21.0 (#65)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb",
+      "releases": [
+        {
+          "tag": "v0.54.0",
+          "commits": [
+            {
+              "SHA": "032f914e5",
+              "Subject": "Prepare for release v0.54.0 (#446)"
+            },
+            {
+              "SHA": "235ee0838",
+              "Subject": "Derive log retention period from the archiver's RetentionPolicy (#444)"
+            },
+            {
+              "SHA": "221abe48b",
+              "Subject": "Fix nil pointer panic when MariaDBArchiver has no manifestBackup (#445)"
+            },
+            {
+              "SHA": "0d13ee35e",
+              "Subject": "Use the maxscale service template alias for the MaxScale Service (#442)"
+            },
+            {
+              "SHA": "2471592b5",
+              "Subject": "DC-DR: MariaDB Galera across data centers (per-DC PetSets, spoke delivery, DR status) (#443)"
+            },
+            {
+              "SHA": "a960ef583",
+              "Subject": "Look up PITR snapshots in the repository namespace (#441)"
+            },
+            {
+              "SHA": "9eec19123",
+              "Subject": "Fix cross-namespace PITR restore (#440)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb-archiver",
+      "releases": [
+        {
+          "tag": "v0.30.0",
+          "commits": [
+            {
+              "SHA": "dfc71a4a",
+              "Subject": "Prepare for release v0.30.0 (#111)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.50.0",
+          "commits": [
+            {
+              "SHA": "a0fa9259",
+              "Subject": "Prepare for release v0.50.0 (#195)"
+            },
+            {
+              "SHA": "6d3bf6fd",
+              "Subject": "DC-DR: fail-closed fence, cross-DC Galera channel and safe handover (#194)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.30.0",
+          "commits": [
+            {
+              "SHA": "6ff2f013",
+              "Subject": "Prepare for release v0.30.0 (#91)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mariadb-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "9f2e49b5",
+              "Subject": "Prepare for release v0.28.0 (#108)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/memcached",
+      "releases": [
+        {
+          "tag": "v0.64.0",
+          "commits": [
+            {
+              "SHA": "e95e1cb99",
+              "Subject": "Prepare for release v0.64.0 (#563)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/migrator",
+      "releases": [
+        {
+          "tag": "v0.10.0",
+          "commits": [
+            {
+              "SHA": "6831b06a",
+              "Subject": "Prepare for release v0.10.0 (#62)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/milvus",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "3ba1c117",
+              "Subject": "Prepare for release v0.11.0 (#94)"
+            },
+            {
+              "SHA": "8b6dc017",
+              "Subject": "Add DC-DR for Milvus (#91)"
+            },
+            {
+              "SHA": "fb416e08",
+              "Subject": "Surface a missing Etcd CRD for internal meta storage as an event and condition (#92)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/milvus-archiver",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "1cecd9b",
+              "Subject": "Prepare for release v0.4.0 (#11)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/milvus-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.3.0",
+          "commits": [
+            {
+              "SHA": "3c62c70",
+              "Subject": "Prepare for release v0.3.0 (#10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/milvus-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "6fd717a",
+              "Subject": "Prepare for release v0.4.0 (#6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mongodb",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "21bf5178e",
+              "Subject": "Prepare for release v0.63.0 (#797)"
+            },
+            {
+              "SHA": "8cb571168",
+              "Subject": "Resume health check when a parallel ops task fails (#796)"
+            },
+            {
+              "SHA": "7ed0b3729",
+              "Subject": "Fail the ops request when a parallel task hits its timeout (#795)"
+            },
+            {
+              "SHA": "a21d668e7",
+              "Subject": "Copy restore storage credential Secret into the DB namespace for oplog restore (#794)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mongodb-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "424665a9",
+              "Subject": "Prepare for release v0.31.0 (#96)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mongodb-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "99147821",
+              "Subject": "Prepare for release v0.33.0 (#143)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mssql-coordinator",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "c1eab014",
+              "Subject": "Prepare for release v0.25.0 (#89)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mssqlserver",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "e413fcb4",
+              "Subject": "Prepare for release v0.25.0 (#167)"
+            },
+            {
+              "SHA": "4402972b",
+              "Subject": "Fix MSSQL log-backup archiver using a stale password after rotate-auth (#165)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mssqlserver-archiver",
+      "releases": [
+        {
+          "tag": "v0.24.0",
+          "commits": [
+            {
+              "SHA": "18b6d29",
+              "Subject": "Prepare for release v0.24.0 (#41)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mssqlserver-walg-plugin",
+      "releases": [
+        {
+          "tag": "v0.24.0",
+          "commits": [
+            {
+              "SHA": "b0626818",
+              "Subject": "Prepare for release v0.24.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "929a6f035",
+              "Subject": "Prepare for release v0.63.0 (#795)"
+            },
+            {
+              "SHA": "588a0c532",
+              "Subject": "Log retention from policy (#794)"
+            },
+            {
+              "SHA": "01b7923bd",
+              "Subject": "Default archiver full backup job runAsUser from the DB (#793)"
+            },
+            {
+              "SHA": "c11878e33",
+              "Subject": "DC-DR: MySQL across data centers (per-DC PetSets, spoke delivery, DR status) (#792)"
+            },
+            {
+              "SHA": "12a560fb2",
+              "Subject": "Look up PITR snapshots in the repository namespace (#791)"
+            },
+            {
+              "SHA": "1271b6b53",
+              "Subject": "Fix cross-namespace PITR restore (#790)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-archiver",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "e87ada11",
+              "Subject": "Prepare for release v0.31.0 (#124)"
+            },
+            {
+              "SHA": "6bbbd1f9",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#122)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-coordinator",
+      "releases": [
+        {
+          "tag": "v0.48.0",
+          "commits": [
+            {
+              "SHA": "c1ef7459",
+              "Subject": "Prepare for release v0.48.0 (#199)"
+            },
+            {
+              "SHA": "d8874520",
+              "Subject": "Add DC-DR support (#198)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "6c35c01d",
+              "Subject": "Prepare for release v0.31.0 (#93)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "7df4e445",
+              "Subject": "Prepare for release v0.33.0 (#129)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/mysql-router-init",
+      "releases": [
+        {
+          "tag": "v0.48.0",
+          "commits": [
+            {
+              "SHA": "a6567cc",
+              "Subject": "Prepare for release v0.48.0 (#75)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/neo4j",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "f2af4dc9",
+              "Subject": "Prepare for release v0.11.0 (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/ops-manager",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "2496c16b9",
+              "Subject": "Prepare for release v0.57.0 (#915)"
+            },
+            {
+              "SHA": "df8a7a230",
+              "Subject": "Use the innoDBCluster MySQL update constraints in recommendations (#914)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/oracle",
+      "releases": [
+        {
+          "tag": "v0.16.0",
+          "commits": [
+            {
+              "SHA": "c5b02820",
+              "Subject": "Prepare for release v0.16.0 (#94)"
+            },
+            {
+              "SHA": "8b55e1eb",
+              "Subject": "Add branched mode for KubeDB Courier Branch (#67)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/oracle-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "4021a1f",
+              "Subject": "Prepare for release v0.4.0 (#14)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/oracle-coordinator",
+      "releases": [
+        {
+          "tag": "v0.16.0",
+          "commits": [
+            {
+              "SHA": "ce85e0fe",
+              "Subject": "Prepare for release v0.16.0 (#52)"
+            },
+            {
+              "SHA": "f9d0894a",
+              "Subject": "Re-bootstrap Data Guard on a volume cloned from another petset (#51)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/percona-xtradb",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "696383613",
+              "Subject": "Prepare for release v0.57.0 (#482)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/percona-xtradb-coordinator",
+      "releases": [
+        {
+          "tag": "v0.43.0",
+          "commits": [
+            {
+              "SHA": "0310d5cd",
+              "Subject": "Prepare for release v0.43.0 (#142)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/pg-coordinator",
+      "releases": [
+        {
+          "tag": "v0.54.0",
+          "commits": [
+            {
+              "SHA": "a5c7765d",
+              "Subject": "Prepare for release v0.54.0 (#300)"
+            },
+            {
+              "SHA": "65cf4f01",
+              "Subject": "Postgres DC-DR: all coordinator changes in one branch (#299)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/pgbouncer",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "c7a307106",
+              "Subject": "Prepare for release v0.57.0 (#437)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/pgpool",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "feb9d9cd",
+              "Subject": "Prepare for release v0.25.0 (#158)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "bbf56a0e6",
+              "Subject": "Prepare for release v0.70.0 (#975)"
+            },
+            {
+              "SHA": "b89b7a7c7",
+              "Subject": "Enable the exporter stat_checkpointer collector for PostgreSQL 17+ (#971)"
+            },
+            {
+              "SHA": "a0d3727de",
+              "Subject": "Postgres DC-DR: all ops, monitoring and backup changes in one branch (#970)"
+            },
+            {
+              "SHA": "b86f6cca8",
+              "Subject": "Derive log retention period from the archiver's RetentionPolicy (#974)"
+            },
+            {
+              "SHA": "e3bd068cb",
+              "Subject": "Set repository namespace in PITR RestoreSession data source (#969)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres-archiver",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": [
+            {
+              "SHA": "b793074a",
+              "Subject": "Prepare for release v0.31.0 (#133)"
+            },
+            {
+              "SHA": "330e1223",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#132)"
+            },
+            {
+              "SHA": "d8af85ee",
+              "Subject": "Postgres DC-DR: WAL archiving changes on current master (#129)"
+            },
+            {
+              "SHA": "316e1c8c",
+              "Subject": "Add Postgres 19 (#130)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/postgres-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "69f7c816",
+              "Subject": "Prepare for release v0.33.0 (#140)"
+            },
+            {
+              "SHA": "17b700c0",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#139)"
+            },
+            {
+              "SHA": "3dcf47cf",
+              "Subject": "Postgres DC-DR: logical and physical backup changes in one branch (#137)"
+            },
+            {
+              "SHA": "982b0f9e",
+              "Subject": "Add Postgres 19 (#138)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/provider-aws",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/provider-azure",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/provider-gcp",
+      "releases": [
+        {
+          "tag": "v0.31.0",
+          "commits": null
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/provisioner",
+      "releases": [
+        {
+          "tag": "v0.70.0",
+          "commits": [
+            {
+              "SHA": "0b92c2435",
+              "Subject": "Prepare for release v0.70.0 (#250)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/proxysql",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "d4f5e35f8",
+              "Subject": "Prepare for release v0.57.0 (#459)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/qdrant-csi-snapshotter-plugin",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": [
+            {
+              "SHA": "ae0059a",
+              "Subject": "Prepare for release v0.2.0 (#5)"
+            },
+            {
+              "SHA": "502c20b",
+              "Subject": "Snapshot Backup Qdrant With Kubestash (#1)"
+            },
+            {
+              "SHA": "4b27858",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#4)"
+            },
+            {
+              "SHA": "709ab7b",
+              "Subject": "Configure dependabot refresh schedule (#3)"
+            },
+            {
+              "SHA": "0a68a59",
+              "Subject": "Configure dependabot refresh schedule (#2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/qdrant-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.6.0",
+          "commits": [
+            {
+              "SHA": "675e230",
+              "Subject": "Prepare for release v0.6.0 (#17)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/rabbitmq",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "b54d509b",
+              "Subject": "Prepare for release v0.25.0 (#162)"
+            },
+            {
+              "SHA": "8e207181",
+              "Subject": "Add CI-gated RabbitMQ DC-DR operator substrate (#143)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/rabbitmq-coordinator",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": [
+            {
+              "SHA": "3d33896",
+              "Subject": "Prepare for release v0.2.0 (#4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/redis",
+      "releases": [
+        {
+          "tag": "v0.63.0",
+          "commits": [
+            {
+              "SHA": "c5fa72539",
+              "Subject": "Prepare for release v0.63.0 (#688)"
+            },
+            {
+              "SHA": "d625d69a2",
+              "Subject": "Add DC-DR (#687)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/redis-coordinator",
+      "releases": [
+        {
+          "tag": "v0.49.0",
+          "commits": [
+            {
+              "SHA": "cccec857",
+              "Subject": "Prepare for release v0.49.0 (#175)"
+            },
+            {
+              "SHA": "07b20f01",
+              "Subject": "Add DC-DR (#174)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/redis-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.33.0",
+          "commits": [
+            {
+              "SHA": "11858e57",
+              "Subject": "Prepare for release v0.33.0 (#122)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/replication-mode-detector",
+      "releases": [
+        {
+          "tag": "v0.57.0",
+          "commits": [
+            {
+              "SHA": "bcf4af07",
+              "Subject": "Prepare for release v0.57.0 (#336)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/schema-manager",
+      "releases": [
+        {
+          "tag": "v0.46.0",
+          "commits": [
+            {
+              "SHA": "f75b5fcc",
+              "Subject": "Prepare for release v0.46.0 (#182)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/singlestore",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "a31784c8",
+              "Subject": "Prepare for release v0.25.0 (#152)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/singlestore-coordinator",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "fdb07294",
+              "Subject": "Prepare for release v0.25.0 (#86)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/singlestore-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.28.0",
+          "commits": [
+            {
+              "SHA": "c72cb382",
+              "Subject": "Prepare for release v0.28.0 (#101)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/solr-backup-plugin",
+      "releases": [
+        {
+          "tag": "v0.4.0",
+          "commits": [
+            {
+              "SHA": "44daa1f9",
+              "Subject": "Replace hub command with gh command in script (#28)"
+            },
+            {
+              "SHA": "ec03eb9c",
+              "Subject": "Prepare for release v0.4.0 (#27)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/tests",
+      "releases": [
+        {
+          "tag": "v0.55.0",
+          "commits": [
+            {
+              "SHA": "4e732f5ac",
+              "Subject": "Prepare for release v0.55.0 (#564)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/ui-server",
+      "releases": [
+        {
+          "tag": "v0.46.0",
+          "commits": [
+            {
+              "SHA": "572012f90",
+              "Subject": "Prepare for release v0.46.0 (#234)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/weaviate",
+      "releases": [
+        {
+          "tag": "v0.11.0",
+          "commits": [
+            {
+              "SHA": "49657ec6",
+              "Subject": "Prepare for release v0.11.0 (#67)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/webhook-server",
+      "releases": [
+        {
+          "tag": "v0.46.0",
+          "commits": [
+            {
+              "SHA": "c2bfb614d",
+              "Subject": "Prepare for release v0.46.0 (#251)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/xtrabackup-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.18.0",
+          "commits": [
+            {
+              "SHA": "bb500087",
+              "Subject": "Prepare for release v0.18.0 (#70)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/zookeeper",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "69c5dd85",
+              "Subject": "Prepare for release v0.25.0 (#147)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/kubedb/zookeeper-restic-plugin",
+      "releases": [
+        {
+          "tag": "v0.25.0",
+          "commits": [
+            {
+              "SHA": "b3cd1cb0",
+              "Subject": "Prepare for release v0.25.0 (#85)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

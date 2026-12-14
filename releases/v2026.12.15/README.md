@@ -1,4 +1,4 @@
-# KubeDB v2026.12.15 (2026-12-13)
+# KubeDB v2026.12.15 (2026-12-14)
 
 
 ## [kubedb/aerospike](https://github.com/kubedb/aerospike)
@@ -348,6 +348,14 @@
 ### [v0.4.0](https://github.com/kubedb/milvus-archiver/releases/tag/v0.4.0)
 
 - [1cecd9b](https://github.com/kubedb/milvus-archiver/commit/1cecd9b) Prepare for release v0.4.0 (#11)
+
+
+
+## [kubedb/milvus-csi-snapshotter-plugin](https://github.com/kubedb/milvus-csi-snapshotter-plugin)
+
+### [v0.4.0](https://github.com/kubedb/milvus-csi-snapshotter-plugin/releases/tag/v0.4.0)
+
+- [6fd717a](https://github.com/kubedb/milvus-csi-snapshotter-plugin/commit/6fd717a) Prepare for release v0.4.0 (#6)
 
 
 
